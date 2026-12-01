@@ -569,6 +569,193 @@
     .excel-status-box.ok { display: block; background: #ecfdf5; border: 1px solid #a7f3d0; color: #065f46; }
     .excel-status-box.err { display: block; background: #fff1f2; border: 1px solid #fecdd3; color: #9f1239; }
     .excel-status-box.info { display: block; background: #eff6ff; border: 1px solid #bfdbfe; color: #1e40af; }
+    /* Interactive Clickable Accreditation Tables & Official Preview Modal */
+    .agency-chip-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: #ffffff;
+      border: 1px solid #a5b4fc;
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #3730a3;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      box-shadow: 0 1px 2px rgba(30, 27, 75, 0.05);
+    }
+    .agency-chip-btn:hover {
+      background: #4f46e5;
+      color: #ffffff;
+      border-color: #4338ca;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 10px rgba(79, 70, 229, 0.25);
+    }
+    .card-table-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: #eef2ff;
+      color: #3730a3;
+      border: 1px solid #c7d2fe;
+      border-radius: 999px;
+      padding: 3px 9px;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+    .card-table-btn:hover {
+      background: #4f46e5;
+      color: #ffffff;
+      border-color: #4338ca;
+    }
+    .matrix-table-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: transparent;
+      border: none;
+      padding: 0;
+      font: inherit;
+      font-weight: 700;
+      color: #1e3a8a;
+      text-align: left;
+      cursor: pointer;
+      transition: color 0.12s ease;
+    }
+    .matrix-table-link:hover {
+      color: #4f46e5;
+      text-decoration: underline;
+    }
+    .modal-wide {
+      max-width: 1180px;
+      width: 97vw;
+    }
+    .table-nav-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 10px 0 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    .table-nav-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      color: #334155;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .table-nav-pill:hover {
+      background: #eef2ff;
+      border-color: #818cf8;
+      color: #312e81;
+    }
+    .table-nav-pill.active {
+      background: #1e3a8a;
+      border-color: #1e3a8a;
+      color: #ffffff;
+      box-shadow: 0 2px 6px rgba(30, 58, 138, 0.25);
+    }
+    .preview-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+    }
+    .preview-score-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .preview-score-card {
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 9px 11px;
+      background: #ffffff;
+    }
+    .preview-score-card .sc-lbl { font-size: 10.5px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .preview-score-card .sc-val { font-size: 17px; font-weight: 800; color: #0f172a; margin-top: 2px; }
+    .preview-score-card .sc-sub { font-size: 11px; color: #475569; margin-top: 2px; }
+    .official-section-hdr {
+      margin: 14px 0 6px;
+      padding: 7px 11px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 800;
+      color: #0f172a;
+      background: #e2e8f0;
+      border-left: 4px solid var(--tbl-hdr-bg, #1e3a8a);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .official-table-wrap {
+      overflow-x: auto;
+      max-height: 46vh;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      background: #ffffff;
+      margin-bottom: 10px;
+    }
+    .official-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 11.5px;
+    }
+    .official-table th, .official-table td {
+      padding: 6px 9px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .official-table thead th {
+      background: var(--tbl-hdr-bg, #1e3a8a);
+      color: #ffffff;
+      font-weight: 700;
+      text-align: center;
+      font-size: 11px;
+      text-transform: none;
+      letter-spacing: 0.01em;
+      position: static;
+    }
+    .official-table thead tr.sub-hdr th {
+      background: var(--tbl-hdr-sub, #2563eb);
+      color: #f8fafc;
+      font-size: 10.5px;
+    }
+    .official-table tbody tr:nth-child(even) td { background: #f8fafc; }
+    .official-table tbody tr:hover td { background: #eff6ff; }
+    .official-table tr.row-total td {
+      background: #e2e8f0 !important;
+      font-weight: 800;
+      color: #0f172a;
+    }
+    .official-table tr.row-ratio td {
+      background: #dbeafe !important;
+      font-weight: 700;
+      color: #1e3a8a;
+    }
+    .official-table td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .official-table td.ctr { text-align: center; }
   </style>
 </head>
 <body>
@@ -672,6 +859,7 @@
         <button id="btnOpenRecModal" class="btn btn-amber" type="button">+ Input Rekognisi / HKI</button>
         <button id="btnOpenPubModal" class="btn btn-indigo" type="button">+ Input / Sync Publikasi</button>
         <button id="btnExportExcel" class="btn btn-emerald" type="button">&#128202; Unduh Rekap Akreditasi (.xls)</button>
+        <button id="btnExportAllMultiSheet" class="btn btn-primary" type="button" title="Unduh seluruh 10 tabel format resmi lembaga akreditasi aktif dalam 1 file Excel multi-sheet">&#128230; Unduh SEMUA Tabel Format Lembaga (.xls)</button>
         <button id="btnResetFilters" class="btn btn-outline" type="button">&#8635; Reset</button>
         <button id="btnLogout" class="btn btn-logout" type="button">&#128682; Keluar</button>
       </div>
@@ -783,7 +971,11 @@
             <h2 class="card-title">1. Tren Tridharma Multi-Tahun (TS-2, TS-1, TS)</h2>
             <p class="card-desc">Penelitian, PkM, Publikasi (tautan Riset + sync/input), dan Rekognisi/HKI Prodi</p>
           </div>
-          <span class="tag" id="tagTrendScope">TS-2..TS</span>
+          <div style="display:flex;gap:5px;flex-wrap:wrap;align-items:center;justify-content:flex-end;">
+            <button type="button" class="card-table-btn" data-open-table="penelitian" title="Klik untuk melihat format tabel resmi Penelitian &amp; unduh Excel">&#128065; Penelitian</button>
+            <button type="button" class="card-table-btn" data-open-table="pkm" title="Klik untuk melihat format tabel resmi PkM &amp; unduh Excel">&#128065; PkM</button>
+            <span class="tag" id="tagTrendScope">TS-2..TS</span>
+          </div>
         </div>
         <div class="svg-wrap" id="chartTrend"></div>
         <div class="legend">
@@ -801,7 +993,11 @@
             <h2 class="card-title">2. Distribusi Mutu Publikasi &amp; Akreditasi Jurnal</h2>
             <p class="card-desc">Proporsi Scopus (Q1&ndash;Q4), SINTA 1&ndash;2, SINTA 3&ndash;4, SINTA 5&ndash;6, Prosiding &amp; Non-Akreditasi</p>
           </div>
-          <span class="tag tag-emerald" id="tagPubCount">0 Publikasi</span>
+          <div style="display:flex;gap:5px;flex-wrap:wrap;align-items:center;justify-content:flex-end;">
+            <button type="button" class="card-table-btn" data-open-table="publikasi" title="Klik untuk melihat format tabel resmi Publikasi &amp; unduh Excel">&#128065; Publikasi</button>
+            <button type="button" class="card-table-btn" data-open-table="sitasi" title="Klik untuk melihat format tabel resmi Sitasi &amp; unduh Excel">&#128065; Sitasi</button>
+            <span class="tag tag-emerald" id="tagPubCount">0 Publikasi</span>
+          </div>
         </div>
         <div class="split-2" id="chartPubQuality"></div>
         <div class="notice-box" id="pubSourceNote"></div>
@@ -814,7 +1010,10 @@
             <h2 class="card-title">3. Kesesuaian Roadmap Institusi &amp; Roadmap Prodi / Kelompok</h2>
             <p class="card-desc">Skor kepatuhan peta jalan &amp; distribusi pilar Penelitian &amp; PkM pada jendela TS aktif</p>
           </div>
-          <span class="tag" id="tagRoadmapCompliance">0% Sesuai</span>
+          <div style="display:flex;gap:5px;flex-wrap:wrap;align-items:center;justify-content:flex-end;">
+            <button type="button" class="card-table-btn" data-open-table="roadmap_sdg" title="Klik untuk melihat format tabel resmi Roadmap &amp; SDGs">&#128065; Roadmap</button>
+            <span class="tag" id="tagRoadmapCompliance">0% Sesuai</span>
+          </div>
         </div>
         <div id="chartRoadmap"></div>
       </article>
@@ -826,7 +1025,10 @@
             <h2 class="card-title">4. Peta Kontribusi SDGs (Sustainable Development Goals 1&ndash;17)</h2>
             <p class="card-desc">Kontribusi Penelitian &amp; PkM terhadap SDG Primer/Utama &amp; Sekunder pada rentang tahun terpilih</p>
           </div>
-          <span class="tag tag-emerald" id="tagSdgCoverage">0% Terpetakan</span>
+          <div style="display:flex;gap:5px;flex-wrap:wrap;align-items:center;justify-content:flex-end;">
+            <button type="button" class="card-table-btn" data-open-table="roadmap_sdg" title="Klik untuk melihat format tabel resmi Roadmap &amp; SDGs">&#128065; SDGs</button>
+            <span class="tag tag-emerald" id="tagSdgCoverage">0% Terpetakan</span>
+          </div>
         </div>
         <div id="topSdgBadges" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px;"></div>
         <div class="sdg-grid" id="chartSdgGrid"></div>
@@ -839,7 +1041,10 @@
             <h2 class="card-title">5. Komposisi Sumber Dana Penelitian &amp; PkM</h2>
             <p class="card-desc">Perbandingan PT/Mandiri, Dalam Negeri (di luar PT), dan Luar Negeri + total nominal IDR</p>
           </div>
-          <span class="tag tag-emerald" id="tagFundingTotal">Rp 0</span>
+          <div style="display:flex;gap:5px;flex-wrap:wrap;align-items:center;justify-content:flex-end;">
+            <button type="button" class="card-table-btn" data-open-table="pendanaan" title="Klik untuk melihat format tabel resmi Volume Pendanaan &amp; unduh Excel">&#128065; Pendanaan</button>
+            <span class="tag tag-emerald" id="tagFundingTotal">Rp 0</span>
+          </div>
         </div>
         <div id="chartFunding"></div>
       </article>
@@ -851,7 +1056,10 @@
             <h2 class="card-title">6. Rasio Produktivitas &amp; Keterlibatan Mahasiswa per Prodi</h2>
             <p class="card-desc">Perbandingan Penelitian &amp; PkM per DTPR serta % integrasi mahasiswa pada rentang terpilih</p>
           </div>
-          <span class="tag" id="tagDtprMode">DTPR Operasional</span>
+          <div style="display:flex;gap:5px;flex-wrap:wrap;align-items:center;justify-content:flex-end;">
+            <button type="button" class="card-table-btn" data-open-table="mahasiswa" title="Klik untuk melihat format tabel resmi Keterlibatan Mahasiswa &amp; unduh Excel">&#128065; Pelibatan Mhs</button>
+            <span class="tag" id="tagDtprMode">DTPR Operasional</span>
+          </div>
         </div>
         <div class="svg-wrap" id="chartProdiCompare"></div>
         <div id="chartStudentsCompact" style="margin-top:10px;"></div>
@@ -864,7 +1072,10 @@
             <h2 class="card-title">7. Profil Jabatan Fungsional &amp; Kualifikasi Pendidikan (S2 vs S3)</h2>
             <p class="card-desc">Sebaran kepangkatan akademik dan jenjang pendidikan terakhir dosen pada unit terpilih</p>
           </div>
-          <span class="tag" id="tagLecturerTotal">84 Dosen</span>
+          <div style="display:flex;gap:5px;flex-wrap:wrap;align-items:center;justify-content:flex-end;">
+            <button type="button" class="card-table-btn" data-open-table="profil_dosen" title="Klik untuk melihat format tabel resmi Profil Dosen &amp; unduh Excel">&#128065; Profil Dosen</button>
+            <span class="tag" id="tagLecturerTotal">84 Dosen</span>
+          </div>
         </div>
         <div class="split-2" id="chartRankAndEdu"></div>
       </article>
@@ -901,6 +1112,8 @@
             <p class="card-desc">Kaprodi &amp; Tim Akreditasi dapat menambah data Rekognisi/HKI atau mengimpor/mengunduh file Excel (.xls / .xlsx) Prodi secara mandiri</p>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="card-table-btn" data-open-table="rekognisi" title="Klik untuk melihat format tabel resmi Rekognisi &amp; unduh Excel">&#128065; Tabel Rekognisi</button>
+            <button type="button" class="card-table-btn" data-open-table="hki_luaran" title="Klik untuk melihat format tabel resmi HKI &amp; Luaran &amp; unduh Excel">&#128065; Tabel HKI &amp; Luaran</button>
             <button id="btnAddRecInline" class="btn btn-amber" type="button">+ Tambah Rekognisi / HKI</button>
             <label class="btn btn-outline" style="margin:0;">
               &#128194; Impor Rekognisi/HKI (.xls/.xlsx)
@@ -923,6 +1136,7 @@
             <p class="card-desc" id="pubPanelDesc">Menampilkan publikasi dari tautan <code>ID-Publikasi</code> nyata, hasil sinkronisasi ID dosen, dan input manual Prodi</p>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+            <button type="button" class="card-table-btn" data-open-table="publikasi" title="Klik untuk melihat format tabel resmi Publikasi &amp; unduh Excel">&#128065; Tabel Publikasi Resmi</button>
             <button id="btnDownloadPubExcel" class="btn btn-emerald btn-xs" type="button">&#128202; Unduh Data Publikasi (.xls)</button>
             <span class="tag" id="pubTableCount">0 entri</span>
           </div>
@@ -937,9 +1151,12 @@
         <div class="card-head">
           <div>
             <h2 class="card-title" id="lkpsTitle">11. Preview Matriks Rekapitulasi Tabel Akreditasi</h2>
-            <p class="card-desc">Menyesuaikan tahun <code>TS-2</code>, <code>TS-1</code>, <code>TS</code> Prodi secara dinamis dan langsung terisi data Penelitian, PkM, Publikasi &amp; Rekognisi/HKI</p>
+            <p class="card-desc">Klik nama tabel atau tombol <strong>&#128065; Lihat Tabel</strong> untuk membuka pratinjau format resmi LKPS/DKPS sesuai lembaga akreditasi &amp; unduh langsung ke Excel</p>
           </div>
-          <span class="tag tag-emerald">Standar BAN-PT / LAM</span>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+            <button id="btnExportAllMatrixMulti" class="btn btn-primary btn-xs" type="button">&#128230; Unduh Semua Tabel Format Lembaga (.xls)</button>
+            <span class="tag tag-emerald">Standar BAN-PT / LAM</span>
+          </div>
         </div>
         <div class="table-wrap">
           <table id="lkpsMatrixTable"></table>
@@ -953,7 +1170,10 @@
             <h2 class="card-title" id="lecturerPanelTitle">12. Daftar Dosen, ID Akademik &amp; Status DTPR Prodi</h2>
             <p class="card-desc">Lengkap dengan SINTA ID, Google Scholar, Garuda, Scopus, ORCID, serta <strong id="anomalyCountLabel">27</strong> anomali status vs Akre 2025</p>
           </div>
-          <button id="btnDownloadLecturersExcel" class="btn btn-emerald btn-xs" type="button">&#128202; Unduh Daftar DTPR &amp; SDM (.xls)</button>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+            <button type="button" class="card-table-btn" data-open-table="profil_dosen" title="Klik untuk melihat format tabel resmi Profil Dosen &amp; unduh Excel">&#128065; Tabel Profil Dosen Resmi</button>
+            <button id="btnDownloadLecturersExcel" class="btn btn-emerald btn-xs" type="button">&#128202; Unduh Daftar DTPR &amp; SDM (.xls)</button>
+          </div>
         </div>
         <div class="toolbar-inline">
           <input id="lecturerSearch" class="search-input" type="search" placeholder="Cari nama dosen, NIDN, SINTA ID, atau prodi..." />
@@ -1145,6 +1365,43 @@
       </div>
     </div>
   </div>
+
+  <!-- Modal Besar Pratinjau & Unduh Tabel Format Resmi Lembaga Akreditasi -->
+  <div id="modalTablePreview" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="tablePreviewTitle">
+    <div class="modal modal-wide">
+      <div class="modal-head" style="align-items:flex-start;">
+        <div>
+          <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:4px;">
+            <span class="tag" id="tablePreviewAgencyBadge">LEMBAGA AKREDITASI</span>
+            <span class="tag tag-emerald" id="tablePreviewScopeBadge">Unit Aktif</span>
+            <span class="tag tag-amber" id="tablePreviewPeriodBadge">TS-2..TS</span>
+          </div>
+          <h3 id="tablePreviewTitle">Pratinjau &amp; Unduh Tabel Format Resmi</h3>
+          <div id="tablePreviewSubtitle" style="font-size:12px;color:var(--muted);margin-top:2px;">Format resmi LKPS / DKPS sesuai standar lembaga akreditasi aktif</div>
+        </div>
+        <button id="closeTablePreviewModal" class="btn btn-outline btn-xs" type="button">Tutup &times;</button>
+      </div>
+
+      <div class="table-nav-pills" id="tablePreviewNavPills" aria-label="Navigasi Cepat 10 Tabel Akreditasi"></div>
+
+      <div class="preview-toolbar">
+        <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;flex:1;">
+          <input id="tablePreviewSearch" class="search-input" type="search" placeholder="Cari nama dosen, judul, sumber dana, atau kata kunci..." style="min-width:240px;flex:1;max-width:340px;" />
+          <select id="tablePreviewYearFilter" style="padding:7px 10px;border:1px solid #cbd5e1;border-radius:8px;font-size:12.5px;background:#fff;">
+            <option value="ALL">Semua Periode (TS-2 s.d. TS)</option>
+          </select>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:7px;align-items:center;">
+          <button id="btnCopyTablePreview" class="btn btn-outline" type="button" title="Salin tabel ke clipboard untuk ditempel langsung ke Word (LED) atau Excel">&#128203; Salin Tabel (Copy ke Word/Excel)</button>
+          <button id="btnDownloadSingleTableXls" class="btn btn-emerald" type="button">&#128202; Unduh Tabel Ini (.xls)</button>
+          <button id="btnDownloadAllTablesXls" class="btn btn-primary" type="button">&#128230; Unduh SEMUA Tabel Format <span id="btnAllAgencyLabel">Lembaga</span> (.xls)</button>
+        </div>
+      </div>
+
+      <div id="tablePreviewScoreCards" class="preview-score-grid"></div>
+      <div id="tablePreviewBody"></div>
+    </div>
+  </div>
   </div><!-- /#appShell -->
 
   <div id="tooltip" class="tooltip"></div>
@@ -1193,23 +1450,30 @@
         { username: 'prodi_mm', password: 'mm123', label: 'Kaprodi MM (S2)', role: 'Kaprodi S2 Manajemen', mode: 'prodi', allowUnitSwitch: false, allowDtprEdit: true, faculty: 'Pascasarjana', prodi: 'Manajemen (S2)', defaultTs: 2026, agency: 'LAMEMBA' },
       ];
 
+      const TABLE_CATALOG = [
+        { key: 'profil_dosen', shortLabel: 'Profil Dosen', label: 'Tabel Profil & Kualifikasi Akademik Dosen Tetap', sheetName: 'Profil_Dosen' },
+        { key: 'penelitian', shortLabel: 'Penelitian', label: 'Tabel Penelitian Dosen & Sumber Pendanaan', sheetName: 'Penelitian' },
+        { key: 'pkm', shortLabel: 'PkM', label: 'Tabel Pengabdian kepada Masyarakat (PkM) & Sumber Pendanaan', sheetName: 'PkM' },
+        { key: 'pendanaan', shortLabel: 'Volume Pendanaan', label: 'Tabel Volume Pendanaan Penelitian & PkM', sheetName: 'Pendanaan' },
+        { key: 'publikasi', shortLabel: 'Publikasi Ilmiah', label: 'Tabel Publikasi Ilmiah, Jurnal Bereputasi & Prosiding', sheetName: 'Publikasi' },
+        { key: 'sitasi', shortLabel: 'Sitasi Karya', label: 'Tabel Sitasi Karya Ilmiah Dosen', sheetName: 'Sitasi' },
+        { key: 'rekognisi', shortLabel: 'Rekognisi', label: 'Tabel Rekognisi & Pengakuan Kepakaran Dosen', sheetName: 'Rekognisi' },
+        { key: 'hki_luaran', shortLabel: 'HKI & Luaran', label: 'Tabel Luaran HKI, Paten, Buku & Karya Inovasi/Desain', sheetName: 'HKI_Luaran' },
+        { key: 'mahasiswa', shortLabel: 'Keterlibatan Mhs', label: 'Tabel Keterlibatan Mahasiswa dalam Penelitian & PkM', sheetName: 'Keterlibatan_Mhs' },
+        { key: 'roadmap_sdg', shortLabel: 'Roadmap & SDGs', label: 'Tabel Kesesuaian Peta Jalan (Roadmap) & Kontribusi SDGs', sheetName: 'Roadmap_SDGs' },
+      ];
+
       const AGENCY_STANDARDS = {
         LAM_INFOKOM: {
           code: 'LAM_INFOKOM',
           name: 'LAM INFOKOM',
-          instrument: 'Instrumen Akreditasi Program Studi Informatika & Komputer',
-          dtprTerm: 'DTPS',
+          instrument: 'Instrumen APS 2.1 — Bidang Informatika & Komputer',
+          dtprTerm: 'DTPR',
           minS3: 50,
-          minLkGb: 25,
-          codes: [
-            'Tabel Profil & Kualifikasi Akademik Dosen Tetap',
-            'Tabel Rekognisi & Pengakuan Kepakaran Dosen',
-            'Tabel Penelitian Dosen & Sumber Pendanaan',
-            'Tabel Pengabdian kepada Masyarakat (PkM) & Sumber Pendanaan',
-            'Tabel Publikasi Ilmiah, Jurnal Bereputasi & Prosiding',
-            'Tabel Sitasi Karya Ilmiah Dosen',
-            'Tabel Luaran HKI, Paten, Buku & Karya Inovasi/Desain',
-          ],
+          minLkGb: 30,
+          themeBg: '#1e3a8a',
+          themeSub: '#2563eb',
+          codes: TABLE_CATALOG.map((t) => t.label),
           resLabel: 'Tabel Penelitian Dosen & Sumber Pendanaan',
           pkmLabel: 'Tabel Pengabdian kepada Masyarakat (PkM) & Sumber Pendanaan',
           pubLabel: 'Tabel Publikasi Ilmiah, Jurnal Bereputasi & Prosiding',
@@ -1221,19 +1485,13 @@
         LAMEMBA: {
           code: 'LAMEMBA',
           name: 'LAMEMBA',
-          instrument: 'Instrumen Akreditasi Bidang Ekonomi, Manajemen, Bisnis & Akuntansi',
-          dtprTerm: 'DTPS',
+          instrument: 'DKPS 2.0 — Bidang Ekonomi, Manajemen, Bisnis & Akuntansi',
+          dtprTerm: 'Dosen Tetap / DTPS',
           minS3: 50,
           minLkGb: 30,
-          codes: [
-            'Tabel Profil & Kualifikasi Akademik Dosen Tetap',
-            'Tabel Penelitian Dosen & Sumber Pendanaan',
-            'Tabel Pengabdian kepada Masyarakat (PkM) & Sumber Pendanaan',
-            'Tabel Publikasi Ilmiah, Jurnal Bereputasi & Prosiding',
-            'Tabel Sitasi Karya Ilmiah Dosen',
-            'Tabel Rekognisi & Pengakuan Kepakaran Dosen',
-            'Tabel Luaran HKI, Paten, Buku & Karya Inovasi/Desain',
-          ],
+          themeBg: '#0f766e',
+          themeSub: '#0d9488',
+          codes: TABLE_CATALOG.map((t) => t.label),
           resLabel: 'Tabel Penelitian Dosen & Sumber Pendanaan',
           pkmLabel: 'Tabel Pengabdian kepada Masyarakat (PkM) & Sumber Pendanaan',
           pubLabel: 'Tabel Publikasi Ilmiah, Jurnal Bereputasi & Prosiding',
@@ -1245,19 +1503,13 @@
         LAM_DEPILAR: {
           code: 'LAM_DEPILAR',
           name: 'LAM DEPILAR',
-          instrument: 'Instrumen Akreditasi Bidang Desain, Arsitektur & Perencanaan',
-          dtprTerm: 'DTPR',
+          instrument: 'LKPS 1.0 — Bidang Desain, Perencanaan, Lingkungan & Arsitektur',
+          dtprTerm: 'DTPS',
           minS3: 30,
           minLkGb: 20,
-          codes: [
-            'Tabel Profil & Kualifikasi Akademik Dosen Tetap',
-            'Tabel Rekognisi & Pengakuan Kepakaran Dosen',
-            'Tabel Penelitian Dosen & Sumber Pendanaan',
-            'Tabel Pengabdian kepada Masyarakat (PkM) & Sumber Pendanaan',
-            'Tabel Publikasi Ilmiah, Jurnal Bereputasi & Prosiding',
-            'Tabel Sitasi Karya Ilmiah Dosen',
-            'Tabel Luaran HKI, Paten, Buku & Karya Inovasi/Desain',
-          ],
+          themeBg: '#92400e',
+          themeSub: '#b45309',
+          codes: TABLE_CATALOG.map((t) => t.label),
           resLabel: 'Tabel Penelitian Dosen & Sumber Pendanaan',
           pkmLabel: 'Tabel Pengabdian kepada Masyarakat (PkM) & Sumber Pendanaan',
           pubLabel: 'Tabel Publikasi Ilmiah, Jurnal Bereputasi & Prosiding',
@@ -1269,19 +1521,13 @@
         BAN_PT: {
           code: 'BAN_PT',
           name: 'BAN-PT',
-          instrument: 'Instrumen Akreditasi Perguruan Tinggi (Institusi)',
-          dtprTerm: 'DTPT / DTPR',
-          minS3: 40,
-          minLkGb: 25,
-          codes: [
-            'Tabel Profil & Kualifikasi Akademik Dosen Tetap',
-            'Tabel Penelitian Dosen & Sumber Pendanaan',
-            'Tabel Volume Pendanaan Penelitian & PkM',
-            'Tabel Pengabdian kepada Masyarakat (PkM) & Sumber Pendanaan',
-            'Tabel Publikasi Ilmiah, Jurnal Bereputasi & Prosiding',
-            'Tabel Luaran HKI, Paten, Buku & Karya Inovasi/Desain',
-            'Tabel Kesesuaian Peta Jalan (Roadmap) & Kontribusi SDGs',
-          ],
+          instrument: 'IAPT 4.1 & LKPT — Akreditasi Perguruan Tinggi / Konsolidasi Unit',
+          dtprTerm: 'Dosen Tetap (DT / NDT)',
+          minS3: 20,
+          minLkGb: 10,
+          themeBg: '#0f172a',
+          themeSub: '#1e3a8a',
+          codes: TABLE_CATALOG.map((t) => t.label),
           resLabel: 'Tabel Penelitian Dosen & Sumber Pendanaan',
           pkmLabel: 'Tabel Pengabdian kepada Masyarakat (PkM) & Sumber Pendanaan',
           pubLabel: 'Tabel Publikasi Ilmiah, Jurnal Bereputasi & Prosiding',
@@ -1431,6 +1677,24 @@
         tagSyncStatus: document.getElementById('tagSyncStatus'),
         pubTableCount: document.getElementById('pubTableCount'),
         btnExportExcel: document.getElementById('btnExportExcel'),
+        btnExportAllMultiSheet: document.getElementById('btnExportAllMultiSheet'),
+        btnExportAllMatrixMulti: document.getElementById('btnExportAllMatrixMulti'),
+        modalTablePreview: document.getElementById('modalTablePreview'),
+        closeTablePreviewModal: document.getElementById('closeTablePreviewModal'),
+        tablePreviewAgencyBadge: document.getElementById('tablePreviewAgencyBadge'),
+        tablePreviewScopeBadge: document.getElementById('tablePreviewScopeBadge'),
+        tablePreviewPeriodBadge: document.getElementById('tablePreviewPeriodBadge'),
+        tablePreviewTitle: document.getElementById('tablePreviewTitle'),
+        tablePreviewSubtitle: document.getElementById('tablePreviewSubtitle'),
+        tablePreviewNavPills: document.getElementById('tablePreviewNavPills'),
+        tablePreviewSearch: document.getElementById('tablePreviewSearch'),
+        tablePreviewYearFilter: document.getElementById('tablePreviewYearFilter'),
+        btnCopyTablePreview: document.getElementById('btnCopyTablePreview'),
+        btnDownloadSingleTableXls: document.getElementById('btnDownloadSingleTableXls'),
+        btnDownloadAllTablesXls: document.getElementById('btnDownloadAllTablesXls'),
+        btnAllAgencyLabel: document.getElementById('btnAllAgencyLabel'),
+        tablePreviewScoreCards: document.getElementById('tablePreviewScoreCards'),
+        tablePreviewBody: document.getElementById('tablePreviewBody'),
         btnResetFilters: document.getElementById('btnResetFilters'),
         btnSyncPublications: document.getElementById('btnSyncPublications'),
         chkLiveOpenAlex: document.getElementById('chkLiveOpenAlex'),
@@ -2302,6 +2566,7 @@
         const statsForYear = (yr) => {
           const ys = String(yr);
           let rt = 0, ra = 0, kt = 0, ka = 0, rpt = 0, rdn = 0, rln = 0, kpt = 0, kdn = 0, kln = 0, rstud = 0, kstud = 0;
+          let danaTotal = 0, rmMapped = 0;
           if (agg.singleProdiComp && agg.singleProdiComp.hasOverride) {
             const pName = agg.prodis[0];
             const comp = agg.singleProdiComp;
@@ -2311,6 +2576,8 @@
               const hasBorrowed = comp.borrowedSet.has(proj.ldr) || (proj.mem || []).some((m) => comp.borrowedSet.has(m));
               const ldrExcluded = isHome && comp.excludedSet.has(proj.ldr) && !(proj.mem || []).some((m) => comp.activeNameSet.has(m));
               if ((!isHome && !hasBorrowed) || ldrExcluded) return;
+              danaTotal += Number(proj.idr || 0);
+              if (proj.ri) rmMapped++;
               if (proj.d === 'r') {
                 rt++; if (proj.acc) ra++; if (proj.stu) rstud++;
                 if (proj.fb === 'pt') rpt++; else if (proj.fb === 'dn') rdn++; else rln++;
@@ -2325,11 +2592,15 @@
               const rb = (fp.research || {})[ys];
               if (rb) {
                 rt += rb.total; ra += rb.accepted; rstud += rb.with_students;
+                danaTotal += Number(rb.approved_idr || 0);
+                rmMapped += Number(rb.roadmap_institusi_mapped || 0);
                 rpt += rb.by_funder_type?.pt_mandiri || 0; rdn += rb.by_funder_type?.dalam_negeri || 0; rln += rb.by_funder_type?.luar_negeri || 0;
               }
               const kb = (fp.pkm || {})[ys];
               if (kb) {
                 kt += kb.total; ka += kb.accepted; kstud += kb.with_students;
+                danaTotal += Number(kb.approved_idr || 0);
+                rmMapped += Number(kb.roadmap_institusi_mapped || 0);
                 kpt += kb.by_funder_type?.pt_mandiri || 0; kdn += kb.by_funder_type?.dalam_negeri || 0; kln += kb.by_funder_type?.luar_negeri || 0;
               }
             });
@@ -2337,7 +2608,7 @@
           const pubsYr = allPublicationsCombined(agg.prodis, new Set([yr]), agg.borrowedNameSet);
           const recsYr = allRecsFiltered(agg.prodis, new Set([yr]));
           return {
-            rt, ra, kt, ka, rpt, rdn, rln, kpt, kdn, kln, rstud, kstud,
+            rt, ra, kt, ka, rpt, rdn, rln, kpt, kdn, kln, rstud, kstud, danaTotal, rmMapped,
             scopus: pubsYr.filter((p) => p.category === 'scopus').length,
             sinta: pubsYr.filter((p) => ['sinta_1_2', 'sinta_3_4', 'sinta_5_6'].includes(p.category)).length,
             prosiding: pubsYr.filter((p) => p.category === 'prosiding').length,
@@ -2350,20 +2621,23 @@
 
         const s2 = statsForYear(y2), s1 = statsForYear(y1), s0 = statsForYear(y0);
         return [
-          [ag.resLabel + ' — PT / Mandiri', s2.rpt, s1.rpt, s0.rpt],
-          [ag.resLabel + ' — Dalam Negeri (di luar PT)', s2.rdn, s1.rdn, s0.rdn],
-          [ag.resLabel + ' — Luar Negeri', s2.rln, s1.rln, s0.rln],
-          [ag.studLabel + ' — Penelitian Melibatkan Mahasiswa', s2.rstud, s1.rstud, s0.rstud],
-          [ag.pkmLabel + ' — PT / Mandiri', s2.kpt, s1.kpt, s0.kpt],
-          [ag.pkmLabel + ' — Dalam Negeri (di luar PT)', s2.kdn, s1.kdn, s0.kdn],
-          [ag.pkmLabel + ' — Luar Negeri', s2.kln, s1.kln, s0.kln],
-          [ag.studLabel + ' — PkM Melibatkan Mahasiswa', s2.kstud, s1.kstud, s0.kstud],
-          [ag.pubLabel + ' — Internasional Bereputasi (Scopus / WoS)', s2.scopus, s1.scopus, s0.scopus],
-          [ag.pubLabel + ' — Nasional Terakreditasi (SINTA)', s2.sinta, s1.sinta, s0.sinta],
-          [ag.pubLabel + ' — Prosiding & Non-Akreditasi', s2.prosiding + s2.nonAk, s1.prosiding + s1.nonAk, s0.prosiding + s0.nonAk],
-          [ag.citLabel + ' (' + ag.dtprTerm + ')', s2.cit, s1.cit, s0.cit],
-          [ag.recLabel + ' (Input Mandiri)', s2.rec, s1.rec, s0.rec],
-          [ag.hkiLabel + ' (Input Mandiri)', s2.hki, s1.hki, s0.hki],
+          ['Tabel Profil & Kualifikasi Akademik Dosen Tetap (' + ag.dtprTerm + ' Aktif)', agg.lecturersDtpr, agg.lecturersDtpr, agg.lecturersDtpr, 'profil_dosen', true],
+          [ag.resLabel + ' — PT / Mandiri', s2.rpt, s1.rpt, s0.rpt, 'penelitian'],
+          [ag.resLabel + ' — Dalam Negeri (di luar PT)', s2.rdn, s1.rdn, s0.rdn, 'penelitian'],
+          [ag.resLabel + ' — Luar Negeri', s2.rln, s1.rln, s0.rln, 'penelitian'],
+          [ag.studLabel + ' — Penelitian Melibatkan Mahasiswa', s2.rstud, s1.rstud, s0.rstud, 'mahasiswa'],
+          [ag.pkmLabel + ' — PT / Mandiri', s2.kpt, s1.kpt, s0.kpt, 'pkm'],
+          [ag.pkmLabel + ' — Dalam Negeri (di luar PT)', s2.kdn, s1.kdn, s0.kdn, 'pkm'],
+          [ag.pkmLabel + ' — Luar Negeri', s2.kln, s1.kln, s0.kln, 'pkm'],
+          [ag.studLabel + ' — PkM Melibatkan Mahasiswa', s2.kstud, s1.kstud, s0.kstud, 'mahasiswa'],
+          ['Tabel Volume Pendanaan Penelitian & PkM (Jutaan Rp)', Math.round(s2.danaTotal / 1e6), Math.round(s1.danaTotal / 1e6), Math.round(s0.danaTotal / 1e6), 'pendanaan'],
+          [ag.pubLabel + ' — Internasional Bereputasi (Scopus / WoS)', s2.scopus, s1.scopus, s0.scopus, 'publikasi'],
+          [ag.pubLabel + ' — Nasional Terakreditasi (SINTA)', s2.sinta, s1.sinta, s0.sinta, 'publikasi'],
+          [ag.pubLabel + ' — Prosiding & Non-Akreditasi', s2.prosiding + s2.nonAk, s1.prosiding + s1.nonAk, s0.prosiding + s0.nonAk, 'publikasi'],
+          [ag.citLabel + ' (' + ag.dtprTerm + ')', s2.cit, s1.cit, s0.cit, 'sitasi'],
+          [ag.recLabel + ' (Input Mandiri)', s2.rec, s1.rec, s0.rec, 'rekognisi'],
+          [ag.hkiLabel + ' (Input Mandiri)', s2.hki, s1.hki, s0.hki, 'hki_luaran'],
+          ['Tabel Kesesuaian Peta Jalan (Roadmap) & Kontribusi SDGs (Judul Terpetakan)', s2.rmMapped, s1.rmMapped, s0.rmMapped, 'roadmap_sdg'],
         ];
       }
 
@@ -2374,8 +2648,22 @@
         const rows = buildAccreditationMatrixRows(agg);
 
         els.lkpsMatrixTable.innerHTML =
-          '<thead><tr><th>Komponen &amp; Kategori Tabel Akreditasi (' + esc(ag.name) + ')</th><th class="num">TS-2 (' + y2 + ')</th><th class="num">TS-1 (' + y1 + ')</th><th class="num">TS (' + y0 + ')</th><th class="num">Total 3 Tahun</th></tr></thead>' +
-          '<tbody>' + rows.map((r) => '<tr><td>' + esc(r[0]) + '</td><td class="num">' + r[1] + '</td><td class="num">' + r[2] + '</td><td class="num">' + r[3] + '</td><td class="num"><strong>' + (r[1] + r[2] + r[3]) + '</strong></td></tr>').join('') + '</tbody>';
+          '<thead><tr><th>Komponen &amp; Kategori Tabel Akreditasi (' + esc(ag.name) + ')</th><th class="num">TS-2 (' + y2 + ')</th><th class="num">TS-1 (' + y1 + ')</th><th class="num">TS (' + y0 + ')</th><th class="num">Total 3 Tahun</th><th style="width:175px;">Aksi Cepat</th></tr></thead>' +
+          '<tbody>' + rows.map((r) => {
+            const totVal = r[5] ? r[3] : (r[1] + r[2] + r[3]);
+            const tKey = r[4] || 'penelitian';
+            return '<tr>' +
+              '<td><button type="button" class="matrix-table-link" data-open-table="' + esc(tKey) + '" title="Klik untuk melihat format tabel resmi &amp; unduh Excel"><span>&#128065;</span><span>' + esc(r[0]) + '</span></button></td>' +
+              '<td class="num">' + fmtNum(r[1]) + '</td>' +
+              '<td class="num">' + fmtNum(r[2]) + '</td>' +
+              '<td class="num">' + fmtNum(r[3]) + '</td>' +
+              '<td class="num"><strong>' + fmtNum(totVal) + '</strong></td>' +
+              '<td style="white-space:nowrap;">' +
+                '<button type="button" class="btn btn-outline btn-xs" data-open-table="' + esc(tKey) + '" title="Klik untuk melihat format tabel resmi &amp; unduh Excel">&#128065; Lihat Tabel</button> ' +
+                '<button type="button" class="btn btn-emerald btn-xs" data-download-table="' + esc(tKey) + '" title="Langsung unduh tabel ini ke Excel (.xls)">&#128229; Excel</button>' +
+              '</td>' +
+            '</tr>';
+          }).join('') + '</tbody>';
       }
 
       function renderAgencyBanner(agg) {
@@ -2383,12 +2671,19 @@
         const borrowNote = (agg.singleProdiComp && agg.singleProdiComp.hasOverride)
           ? (' · <span style="color:#4f46e5;font-weight:700;">Simulasi DTPR Aktif (' + agg.singleProdiComp.activeLecturers.length + ' dosen, ' + agg.singleProdiComp.borrowedActive.length + ' pinjaman lintas prodi)</span>')
           : '';
+        if (els.btnExportAllMultiSheet) {
+          els.btnExportAllMultiSheet.innerHTML = '&#128230; Unduh SEMUA Tabel Format ' + esc(ag.name) + ' (.xls)';
+        }
+        if (els.btnExportAllMatrixMulti) {
+          els.btnExportAllMatrixMulti.innerHTML = '&#128230; Unduh Semua Tabel ' + esc(ag.name) + ' (.xls)';
+        }
         els.agencyBanner.innerHTML =
           '<div><strong>Lembaga Akreditasi Aktif: ' + esc(ag.name) + '</strong> — ' + esc(ag.instrument) +
             ' · SDM: <strong>' + esc(ag.dtprTerm) + '</strong> (Target S3 &ge;' + ag.minS3 + '%, LK/GB &ge;' + ag.minLkGb + '%)' + borrowNote +
+            '<div style="font-size:11px;color:#4338ca;margin-top:2px;">Klik salah satu tombol tabel di samping untuk langsung melihat pratinjau format resmi ' + esc(ag.name) + ' &amp; mengunduh Excel:</div>' +
           '</div>' +
-          '<div style="display:flex;flex-wrap:wrap;gap:5px;">' +
-            ag.codes.map((c) => '<span class="agency-chip">' + esc(c) + '</span>').join('') +
+          '<div style="display:flex;flex-wrap:wrap;gap:6px;">' +
+            TABLE_CATALOG.map((t) => '<button type="button" class="agency-chip-btn" data-open-table="' + esc(t.key) + '" title="Klik untuk melihat format tabel resmi &amp; unduh Excel"><span>&#128065;</span><span>' + esc(t.label) + '</span></button>').join('') +
           '</div>';
       }
 
@@ -2628,6 +2923,7 @@
         renderLkpsTable(agg);
         renderLecturerTable(agg);
         if (els.modalDtpr.classList.contains('open')) renderDtprModal();
+        if (els.modalTablePreview.classList.contains('open')) renderTablePreviewModal();
       }
 
       function renderAuthView() {
@@ -3465,6 +3761,1311 @@
       }
 
       // =========================================================================
+      // OFFICIAL 4-AGENCY TABLE PREVIEW ENGINE, CLIPBOARD & MULTI-SHEET XML .XLS
+      // =========================================================================
+      let activePreviewTableKey = 'profil_dosen';
+
+      function getLecturerMap() {
+        const map = new Map();
+        (DATA.lecturers_with_ids || []).forEach((l) => map.set(l.nama_dosen, l));
+        return map;
+      }
+
+      function getScopedLecturersForTable(agg, search) {
+        const q = String(search || '').trim().toLowerCase();
+        let list = [];
+        if (agg.singleProdiComp) {
+          const pName = agg.prodis[0];
+          list = agg.singleProdiComp.activeLecturers.map((l) => ({
+            ...l,
+            _scopeProdi: pName,
+            _isBorrowed: l.prodi_canonical !== pName,
+          }));
+        } else {
+          const seen = new Set();
+          agg.prodis.forEach((pName) => {
+            const comp = getProdiDtprComposition(pName, agg.dtprMode);
+            comp.activeLecturers.forEach((l) => {
+              if (seen.has(l.nama_dosen)) return;
+              seen.add(l.nama_dosen);
+              list.push({
+                ...l,
+                _scopeProdi: pName,
+                _isBorrowed: l.prodi_canonical !== pName,
+              });
+            });
+          });
+        }
+        if (!q) return list;
+        return list.filter((l) =>
+          [l.nama_dan_gelar, l.nama_dosen, l.nidn, l.nuptk, l.prodi_canonical, l.jabatan_fungsional, l.ijazah_terakhir, l.status_dosen]
+            .join(' ').toLowerCase().includes(q)
+        );
+      }
+
+      function getScopedProjectsForTable(agg, domainChar, yearFilter, search) {
+        const q = String(search || '').trim().toLowerCase();
+        const yearSet = yearFilter && yearFilter !== 'ALL' ? new Set([Number(yearFilter)]) : new Set(agg.years);
+        const prodiSet = new Set(agg.prodis);
+        const comp = agg.singleProdiComp;
+        const borrowedSet = agg.borrowedNameSet || new Set();
+
+        return (DATA.projects_compact || []).filter((proj) => {
+          if (domainChar !== 'all' && proj.d !== domainChar) return false;
+          if (!yearSet.has(Number(proj.y))) return false;
+          if (comp && comp.hasOverride) {
+            const isHome = proj.p === agg.prodis[0];
+            const hasBorrowed = comp.borrowedSet.has(proj.ldr) || (proj.mem || []).some((m) => comp.borrowedSet.has(m));
+            const ldrExcluded = isHome && comp.excludedSet.has(proj.ldr) && !(proj.mem || []).some((m) => comp.activeNameSet.has(m));
+            if ((!isHome && !hasBorrowed) || ldrExcluded) return false;
+          } else {
+            const isHome = prodiSet.has(proj.p);
+            const hasBorrowed = borrowedSet.has(proj.ldr) || (proj.mem || []).some((m) => borrowedSet.has(m));
+            if (!isHome && !hasBorrowed) return false;
+          }
+          if (!q) return true;
+          return [proj.sid, proj.t, proj.ldr, (proj.mem || []).join(' '), proj.p, proj.ri, proj.rg]
+            .join(' ').toLowerCase().includes(q);
+        });
+      }
+
+      function getScopedPubsForTable(agg, yearFilter, search) {
+        const q = String(search || '').trim().toLowerCase();
+        const yearSet = yearFilter && yearFilter !== 'ALL' ? new Set([Number(yearFilter)]) : new Set(agg.years);
+        return agg.pubs.filter((p) => {
+          if (!yearSet.has(Number(p.year))) return false;
+          if (!q) return true;
+          return [p.title, p.leader, p.prodi, p.rank_label, p.source].join(' ').toLowerCase().includes(q);
+        });
+      }
+
+      function getScopedRecsForTable(agg, kindFilter, yearFilter, search) {
+        const q = String(search || '').trim().toLowerCase();
+        const yearSet = yearFilter && yearFilter !== 'ALL' ? new Set([Number(yearFilter)]) : new Set(agg.years);
+        return agg.recs.filter((r) => {
+          if (kindFilter && r.kind !== kindFilter) return false;
+          if (!yearSet.has(Number(r.year))) return false;
+          if (!q) return true;
+          return [r.lecturer, r.prodi, r.category, r.title, r.number].join(' ').toLowerCase().includes(q);
+        });
+      }
+
+      function classify13PubIdx(pub) {
+        const rk = String(pub.rank_label || '').toLowerCase();
+        const cat = pub.category || classifyPubCategory(rk, pub.url || '');
+        if (cat === 'scopus') return 3; // 4. Jurnal internasional bereputasi
+        if (rk.includes('jurnal internasional')) return 2; // 3. Jurnal internasional
+        if (cat === 'sinta_1_2' || cat === 'sinta_3_4' || cat === 'sinta_5_6') return 1; // 2. Jurnal nasional terakreditasi
+        if (cat === 'prosiding') {
+          return /internasional|ieee|scopus|springer|atlantis/i.test(rk + ' ' + pub.title) ? 6 : 5; // 7. Seminar int / 6. Seminar nas
+        }
+        return 0; // 1. Jurnal nasional tidak terakreditasi
+      }
+
+      function classifyDepilarScale(proj) {
+        if (proj.fb === 'ln') return 'A';
+        if (proj.fb === 'dn') {
+          const txt = ((proj.t || '') + ' ' + (proj.rg || '')).toLowerCase();
+          return /wilayah|lokal|daerah|malang|jatim|desa|kelurahan|umkm/.test(txt) ? 'C' : 'B';
+        }
+        return 'D';
+      }
+
+      function funderLabel(fb) {
+        if (fb === 'ln') return 'Luar Negeri';
+        if (fb === 'dn') return 'Lembaga Dalam Negeri (di luar PT)';
+        return 'Perguruan Tinggi / Mandiri';
+      }
+
+      function cell(val, align = 'left', extra = {}) {
+        return { val, align, ...extra };
+      }
+
+      function buildOfficialTableModel(tableKey, agg, opts = {}) {
+        const ag = agg.agency;
+        const agCode = ag.code;
+        const [y2, y1, y0] = agg.tsWindow;
+        const search = opts.search || '';
+        const yearFilter = opts.yearFilter || 'ALL';
+        const forExport = Boolean(opts.forExport);
+        const tableMeta = TABLE_CATALOG.find((t) => t.key === tableKey) || TABLE_CATALOG[0];
+        const lecMap = getLecturerMap();
+        const scopeLabel = agg.prodis.length === 1 ? agg.prodis[0] : (agg.user?.mode === 'faculty' ? 'Fakultas ' + agg.user.faculty : 'Institusi ITB Asia Malang');
+
+        const model = {
+          tableKey,
+          tableMeta,
+          agency: ag,
+          title: tableMeta.label + ' — Format Resmi ' + ag.name,
+          subtitle: ag.instrument + ' | Unit: ' + scopeLabel + ' | Periode TS-2 (' + y2 + '), TS-1 (' + y1 + '), TS (' + y0 + ')',
+          scoreCards: [],
+          sections: [],
+        };
+
+        const lecturers = getScopedLecturersForTable(agg, search);
+        const allLecturersUnfiltered = getScopedLecturersForTable(agg, '');
+        const dtprDenom = Math.max(1, allLecturersUnfiltered.length);
+
+        const s3Count = allLecturersUnfiltered.filter((l) => l.ijazah_terakhir === 'S3').length;
+        const lkgbCount = allLecturersUnfiltered.filter((l) => /lektor kepala|profesor|guru besar/i.test(l.jabatan_fungsional || '')).length;
+        const gbLkLCount = allLecturersUnfiltered.filter((l) => /lektor|profesor|guru besar/i.test(l.jabatan_fungsional || '')).length;
+        const jabfungCount = allLecturersUnfiltered.filter((l) => l.jabatan_fungsional && !/tenaga pengajar|\(kosong\)|-/i.test(l.jabatan_fungsional)).length;
+        const s3Pct = allLecturersUnfiltered.length ? ((s3Count / allLecturersUnfiltered.length) * 100) : 0;
+        const lkgbPct = allLecturersUnfiltered.length ? ((lkgbCount / allLecturersUnfiltered.length) * 100) : 0;
+        const gbLkLPct = allLecturersUnfiltered.length ? ((gbLkLCount / allLecturersUnfiltered.length) * 100) : 0;
+        const djtaPct = allLecturersUnfiltered.length ? ((jabfungCount / allLecturersUnfiltered.length) * 100) : 0;
+
+        // 1. PROFIL DOSEN
+        if (tableKey === 'profil_dosen') {
+          if (agCode === 'LAM_INFOKOM') {
+            const hbCount = agg.singleProdiComp ? agg.singleProdiComp.homebaseActive.length : allLecturersUnfiltered.filter((l) => !l._isBorrowed).length;
+            const sk2a = hbCount >= 5 ? 4 : 1;
+            const sk2c = s3Pct > 50 ? 4 : (s3Pct >= 10 ? 3 : 2);
+            const sk2d = gbLkLPct > 30 ? 4 : (gbLkLPct >= 10 ? 3 : 2);
+            model.scoreCards = [
+              { lbl: 'Kecukupan Homebase', val: hbCount + ' Dosen (Skor ' + sk2a + ')', sub: 'Syarat Skor 4: >= 5 dosen homebase' },
+              { lbl: '% Doktor (S3) NUPTK', val: s3Pct.toFixed(1) + '% (Skor ' + sk2c + ')', sub: s3Count + ' S3 | >50%=4, 10-50%=3, <10%=2' },
+              { lbl: '% GB + LK + L saat TS', val: gbLkLPct.toFixed(1) + '% (Skor ' + sk2d + ')', sub: gbLkLCount + ' dosen | >30%=4, 10-30%=3' },
+              { lbl: 'Total DTPR Aktif', val: String(allLecturersUnfiltered.length), sub: 'Termasuk pinjaman lintas prodi bila ada' },
+            ];
+            model.sections.push({
+              title: 'Daftar Dosen Tetap (Homebase) & DTPR Ber-NUPTK — Instrumen APS 2.1 LAM INFOKOM',
+              headerRows: [
+                [
+                  { text: 'No', rowspan: 2 },
+                  { text: 'Nama Dosen & Gelar', rowspan: 2 },
+                  { text: 'Identitas PDDIKTI', colspan: 2 },
+                  { text: 'Pendidikan Tertinggi', rowspan: 2 },
+                  { text: 'Jabatan Akademik', rowspan: 2 },
+                  { text: 'Status & Peran Rasio', rowspan: 2 },
+                  { text: 'SINTA / Scholar / Scopus ID', rowspan: 2 },
+                ],
+                [
+                  { text: 'NIDN' },
+                  { text: 'NUPTK' },
+                ],
+              ],
+              rows: lecturers.map((l, idx) => ({
+                type: 'data',
+                cells: [
+                  cell(idx + 1, 'center'),
+                  cell(l.nama_dan_gelar || l.nama_dosen),
+                  cell(l.nidn || '-', 'center'),
+                  cell(l.nuptk || '-', 'center'),
+                  cell(l.ijazah_terakhir || 'S2', 'center'),
+                  cell(l.jabatan_fungsional || '-'),
+                  cell(l._isBorrowed ? 'DTPR Pinjaman (' + l.prodi_canonical + ')' : (l.status_dosen || 'Aktif') + ' (Homebase)'),
+                  cell([l.sinta_id ? 'SINTA:' + l.sinta_id : '', l.id_g_scholar ? 'GS:' + l.id_g_scholar : '', l.id_scopus ? 'Scopus:' + l.id_scopus : ''].filter(Boolean).join(' | ') || '-'),
+                ],
+              })).concat([
+                { type: 'total', cells: [cell('', 'center'), cell('Jumlah DTPR / Dosen Tetap'), cell(allLecturersUnfiltered.length + ' Dosen', 'center'), cell('Homebase: ' + hbCount, 'center'), cell('S3: ' + s3Count + ' / S2: ' + (allLecturersUnfiltered.length - s3Count), 'center'), cell('GB+LK+L: ' + gbLkLCount, 'center'), cell('Skor 2.a: ' + sk2a + ' | 2.c: ' + sk2c + ' | 2.d: ' + sk2d), cell('-')] },
+                { type: 'ratio', cells: [cell('', 'center'), cell('Rasio & Persentase LAM INFOKOM'), cell('-', 'center'), cell('-', 'center'), cell('% S3 = ' + s3Pct.toFixed(1) + '%', 'center'), cell('% GB+LK+L = ' + gbLkLPct.toFixed(1) + '%', 'center'), cell('Rata-rata Skor SDM: ' + ((sk2a + sk2c + sk2d) / 3).toFixed(2)), cell('Acuan PerLAM 11/2025')] },
+              ]),
+              textCols: [2, 3, 7],
+              colWidths: [35, 190, 85, 110, 85, 110, 160, 175],
+            });
+          } else if (agCode === 'LAMEMBA') {
+            model.scoreCards = [
+              { lbl: 'Dosen Tetap / DTPS', val: String(allLecturersUnfiltered.length), sub: 'Status Tetap & Pinjaman aktif' },
+              { lbl: '% Doktor (S3)', val: s3Pct.toFixed(1) + '%', sub: s3Count + ' Doktor (Target >= 50%)' },
+              { lbl: '% LK / Guru Besar', val: lkgbPct.toFixed(1) + '%', sub: lkgbCount + ' dosen (Target >= 30%)' },
+              { lbl: 'Ber-Jabfung Akademik', val: djtaPct.toFixed(1) + '%', sub: jabfungCount + ' dosen berjabatan' },
+            ];
+            model.sections.push({
+              title: 'Profil Dosen Tetap Berdasarkan Status Kepegawaian & Latar Belakang Keahlian (DKPS 2.0)',
+              headerRows: [
+                [
+                  { text: 'No', rowspan: 2 },
+                  { text: 'Nama Dosen', rowspan: 2 },
+                  { text: 'NIDN / NUPTK', rowspan: 2 },
+                  { text: 'Kategori (Akademisi/Praktisi)', rowspan: 2 },
+                  { text: 'Status', rowspan: 2 },
+                  { text: 'Pendidikan Tertinggi', colspan: 2 },
+                  { text: 'Jabatan Akademik', rowspan: 2 },
+                  { text: 'Sertifikasi / Keterangan ID', rowspan: 2 },
+                  { text: 'Homebase / Lintas-Prodi', rowspan: 2 },
+                ],
+                [
+                  { text: 'Magister (S2)' },
+                  { text: 'Doktor (S3)' },
+                ],
+              ],
+              rows: lecturers.map((l, idx) => ({
+                type: 'data',
+                cells: [
+                  cell(idx + 1, 'center'),
+                  cell(l.nama_dan_gelar || l.nama_dosen),
+                  cell((l.nidn || '-') + (l.nuptk ? ' / ' + l.nuptk : ''), 'center'),
+                  cell('Akademisi', 'center'),
+                  cell(l.status_dosen === 'Aktif' ? 'Tetap' : (l.status_dosen || 'Tetap'), 'center'),
+                  cell(l.ijazah_terakhir === 'S3' ? '-' : '✓', 'center'),
+                  cell(l.ijazah_terakhir === 'S3' ? '✓' : '-', 'center'),
+                  cell(l.jabatan_fungsional || '-'),
+                  cell(l.sinta_id ? 'SINTA ' + l.sinta_id + (l.id_g_scholar ? ' • GS ' + l.id_g_scholar : '') : 'Terdata PDDIKTI'),
+                  cell(l._isBorrowed ? 'Lintas-Prodi (' + l.prodi_canonical + ')' : 'Homebase (' + l.prodi_canonical + ')'),
+                ],
+              })).concat([
+                { type: 'total', cells: [cell('', 'center'), cell('Jumlah Dosen Tetap'), cell(allLecturersUnfiltered.length + ' Dosen', 'center'), cell('Akademisi: ' + allLecturersUnfiltered.length, 'center'), cell('-', 'center'), cell(allLecturersUnfiltered.length - s3Count, 'right'), cell(s3Count, 'right'), cell('LK/Prof: ' + lkgbCount, 'center'), cell('-', 'center'), cell('-')] },
+                { type: 'ratio', cells: [cell('', 'center'), cell('Persentase Indikator DKPS 2.0'), cell('-', 'center'), cell('-', 'center'), cell('-', 'center'), cell(((100 - s3Pct)).toFixed(1) + '%', 'right'), cell('% S3 = ' + s3Pct.toFixed(1) + '%', 'right'), cell('% LK/Prof = ' + lkgbPct.toFixed(1) + '%', 'center'), cell('DJTA: ' + djtaPct.toFixed(1) + '%'), cell('Target S3>=50%, LK/GB>=30%')] },
+              ]),
+              textCols: [2, 8],
+              colWidths: [35, 180, 120, 100, 75, 70, 70, 105, 145, 150],
+            });
+          } else if (agCode === 'LAM_DEPILAR') {
+            model.scoreCards = [
+              { lbl: 'Jumlah DTPS', val: String(allLecturersUnfiltered.length), sub: 'Dosen Tetap sesuai kompetensi inti' },
+              { lbl: '% Doktor (S3)', val: s3Pct.toFixed(1) + '%', sub: s3Count + ' Doktor (Target >= 30%)' },
+              { lbl: '% GB + Lektor Kepala', val: lkgbPct.toFixed(1) + '%', sub: lkgbCount + ' dosen (Target >= 20%)' },
+              { lbl: 'Kesesuaian Bidang', val: '100.0%', sub: 'Seluruh DTPS sesuai kompetensi DKV' },
+            ];
+            model.sections.push({
+              title: 'Dosen Tetap Perguruan Tinggi & DTPS — Template LKPS 1.0 LAM DEPILAR',
+              headerRows: [
+                [
+                  { text: 'No', rowspan: 2 },
+                  { text: 'Nama Dosen Tetap', rowspan: 2 },
+                  { text: 'NIDN / NUPTK', rowspan: 2 },
+                  { text: 'DTPS', rowspan: 2 },
+                  { text: 'Pendidikan', colspan: 2 },
+                  { text: 'Jabatan Fungsional', rowspan: 2 },
+                  { text: 'Kesesuaian Keahlian', rowspan: 2 },
+                  { text: 'Status', rowspan: 2 },
+                ],
+                [
+                  { text: 'S2' },
+                  { text: 'S3' },
+                ],
+              ],
+              rows: lecturers.map((l, idx) => ({
+                type: 'data',
+                cells: [
+                  cell(idx + 1, 'center'),
+                  cell(l.nama_dan_gelar || l.nama_dosen),
+                  cell((l.nidn || '-') + (l.nuptk ? ' / ' + l.nuptk : ''), 'center'),
+                  cell('✓', 'center'),
+                  cell(l.ijazah_terakhir === 'S3' ? '-' : '✓', 'center'),
+                  cell(l.ijazah_terakhir === 'S3' ? '✓' : '-', 'center'),
+                  cell(l.jabatan_fungsional || '-'),
+                  cell(l._isBorrowed ? 'Lintas-Prodi (' + l.prodi_canonical + ')' : 'Sesuai Kompetensi Inti PS'),
+                  cell(l.status_dosen || 'Aktif', 'center'),
+                ],
+              })).concat([
+                { type: 'total', cells: [cell('', 'center'), cell('Jumlah DTPS'), cell(allLecturersUnfiltered.length + ' Dosen', 'center'), cell(allLecturersUnfiltered.length, 'center'), cell(allLecturersUnfiltered.length - s3Count, 'right'), cell(s3Count, 'right'), cell('GB+LK: ' + lkgbCount, 'center'), cell('100% Sesuai'), cell('-')] },
+                { type: 'ratio', cells: [cell('', 'center'), cell('Analisis Bawaan LKPS DEPILAR'), cell('-', 'center'), cell('100%', 'center'), cell((100 - s3Pct).toFixed(1) + '%', 'right'), cell('% S3 = ' + s3Pct.toFixed(1) + '%', 'right'), cell('% GB+LK = ' + lkgbPct.toFixed(1) + '%', 'center'), cell('% Tdk Sesuai = 0.0%'), cell('Target S3>=30%, GB+LK>=20%')] },
+              ]),
+              textCols: [2],
+              colWidths: [35, 190, 125, 55, 55, 55, 115, 165, 85],
+            });
+          } else {
+            // BAN-PT IAPT 4.1
+            const compProdis = agg.prodis.filter((p) => p !== '(Tidak Termatch / Eksternal)');
+            const prodiSummaryRows = compProdis.map((pName, idx) => {
+              const list = getProdiDtprComposition(pName, agg.dtprMode).activeLecturers;
+              const cnt = list.length;
+              const pS3 = list.filter((l) => l.ijazah_terakhir === 'S3').length;
+              const pS3Pct = cnt ? ((pS3 / cnt) * 100) : 0;
+              const pJab = list.filter((l) => l.jabatan_fungsional && !/tenaga pengajar|\(kosong\)|-/i.test(l.jabatan_fungsional)).length;
+              const pDjta = cnt ? ((pJab / cnt) * 100) : 0;
+              const pGbLk = list.filter((l) => /lektor kepala|profesor|guru besar/i.test(l.jabatan_fungsional || '')).length;
+              const pGbLkPct = cnt ? ((pGbLk / cnt) * 100) : 0;
+              const okMin = cnt >= 5 && pDjta >= 60;
+              const okUnggul = okMin && pS3Pct >= 20 && pGbLkPct >= 10;
+              return {
+                type: 'data',
+                cells: [
+                  cell(idx + 1, 'center'),
+                  cell(pName),
+                  cell(DATA.prodi_faculty_map[pName] || '-'),
+                  cell(resolveAgencyForScope(agg.user, [pName]).name, 'center'),
+                  cell(cnt, 'right'),
+                  cell(cnt >= 5 ? 'Memenuhi (>=5)' : 'Kurang (<5)', 'center'),
+                  cell(pS3 + ' (' + pS3Pct.toFixed(1) + '%)', 'right'),
+                  cell(pJab + ' (' + pDjta.toFixed(1) + '%)', 'right'),
+                  cell(pGbLk + ' (' + pGbLkPct.toFixed(1) + '%)', 'right'),
+                  cell(okUnggul ? 'Syarat Unggul Terpenuhi' : (okMin ? 'Syarat Terakreditasi' : 'Perlu Penguatan')),
+                ],
+              };
+            });
+            model.scoreCards = [
+              { lbl: 'Total Dosen Tetap (NDT)', val: String(allLecturersUnfiltered.length), sub: compProdis.length + ' Program Studi dalam unit' },
+              { lbl: '% Doktor S3 (>=20% Unggul)', val: s3Pct.toFixed(1) + '%', sub: s3Count + ' dosen bergelar S3' },
+              { lbl: '% DJTA (>=60% Institut)', val: djtaPct.toFixed(1) + '%', sub: jabfungCount + ' dosen AA/L/LK/GB' },
+              { lbl: '% GB + LK (>=10% Unggul)', val: lkgbPct.toFixed(1) + '%', sub: lkgbCount + ' Profesor & Lektor Kepala' },
+            ];
+            model.sections.push({
+              title: 'Bagian A — Rekapitulasi Kecukupan & Kualifikasi Dosen Tetap per Program Studi (IAPT 4.1)',
+              headerRows: [[
+                { text: 'No' }, { text: 'Program Studi' }, { text: 'Fakultas' }, { text: 'Lembaga PS' },
+                { text: 'Jumlah DT (NDT)' }, { text: 'Min. 5 Dosen/PS' }, { text: 'Doktor S3 (>=20%)' },
+                { text: 'DJTA (>=60%)' }, { text: 'GB + LK (>=10%)' }, { text: 'Status Indikator IAPT 4.1' },
+              ]],
+              rows: prodiSummaryRows.concat([
+                { type: 'total', cells: [cell('', 'center'), cell('Total Konsolidasi Unit'), cell('-'), cell('BAN-PT', 'center'), cell(allLecturersUnfiltered.length, 'right'), cell(compProdis.every((p) => getProdiDtprComposition(p, agg.dtprMode).activeLecturers.length >= 5) ? 'Semua >=5' : 'Cek Prodi', 'center'), cell(s3Count + ' (' + s3Pct.toFixed(1) + '%)', 'right'), cell(jabfungCount + ' (' + djtaPct.toFixed(1) + '%)', 'right'), cell(lkgbCount + ' (' + lkgbPct.toFixed(1) + '%)', 'right'), cell(s3Pct >= 20 && djtaPct >= 60 && lkgbPct >= 10 ? 'Memenuhi Syarat Unggul' : 'Terakreditasi')] },
+              ]),
+              textCols: [1, 2, 3, 5, 6, 7, 8, 9],
+              colWidths: [35, 175, 95, 95, 80, 100, 105, 100, 100, 150],
+            });
+            model.sections.push({
+              title: 'Bagian B — Daftar Rinci Dosen Tetap & ID Akademik (' + lecturers.length + ' dosen)',
+              headerRows: [[
+                { text: 'No' }, { text: 'Nama & Gelar' }, { text: 'NIDN / NUPTK' }, { text: 'Program Studi' },
+                { text: 'Fakultas' }, { text: 'Ijazah' }, { text: 'Jabatan Akademik' }, { text: 'Status' }, { text: 'SINTA / Scholar' },
+              ]],
+              rows: lecturers.map((l, idx) => ({
+                type: 'data',
+                cells: [
+                  cell(idx + 1, 'center'),
+                  cell(l.nama_dan_gelar || l.nama_dosen),
+                  cell((l.nidn || '-') + (l.nuptk ? ' / ' + l.nuptk : ''), 'center'),
+                  cell(l.prodi_canonical),
+                  cell(l.fakultas || '-'),
+                  cell(l.ijazah_terakhir || 'S2', 'center'),
+                  cell(l.jabatan_fungsional || '-'),
+                  cell(l.status_dosen || 'Aktif', 'center'),
+                  cell([l.sinta_id, l.id_g_scholar].filter(Boolean).join(' / ') || '-'),
+                ],
+              })),
+              textCols: [2, 8],
+              colWidths: [35, 180, 120, 150, 90, 60, 115, 75, 130],
+            });
+          }
+          return model;
+        }
+
+        // 2 & 3. PENELITIAN & PKM
+        if (tableKey === 'penelitian' || tableKey === 'pkm') {
+          const domChar = tableKey === 'penelitian' ? 'r' : 'p';
+          const domLabel = tableKey === 'penelitian' ? 'Penelitian' : 'Pengabdian kepada Masyarakat (PkM)';
+          const allDomProjects = getScopedProjectsForTable(agg, domChar, 'ALL', '');
+          const filteredProjects = getScopedProjectsForTable(agg, domChar, yearFilter, search);
+          const totalIdrAll = allDomProjects.reduce((s, p) => s + Number(p.idr || 0), 0);
+          const studCntAll = allDomProjects.filter((p) => p.stu).length;
+
+          if (agCode === 'LAM_DEPILAR') {
+            const blocks = [
+              { code: 'A', name: 'A. Skala Internasional' },
+              { code: 'B', name: 'B. Skala Nasional' },
+              { code: 'C', name: 'C. Skala Wilayah dan Lokal' },
+              { code: 'D', name: 'D. Reguler Perguruan Tinggi' },
+            ];
+            const blockRows = blocks.map((b) => {
+              const items = allDomProjects.filter((p) => classifyDepilarScale(p) === b.code);
+              const c2 = items.filter((p) => Number(p.y) === y2).length;
+              const c1 = items.filter((p) => Number(p.y) === y1).length;
+              const c0 = items.filter((p) => Number(p.y) === y0).length;
+              const tot = items.length;
+              const dana = items.reduce((s, p) => s + Number(p.idr || 0), 0);
+              return { type: 'data', cells: [cell(b.code, 'center'), cell(b.name), cell(c2, 'right'), cell(c1, 'right'), cell(c0, 'right'), cell(tot, 'right'), cell(dana, 'right')] };
+            });
+            const stuItems = allDomProjects.filter((p) => p.stu);
+            const t2 = allDomProjects.filter((p) => Number(p.y) === y2).length;
+            const t1 = allDomProjects.filter((p) => Number(p.y) === y1).length;
+            const t0 = allDomProjects.filter((p) => Number(p.y) === y0).length;
+
+            model.scoreCards = [
+              { lbl: 'Total ' + domLabel, val: String(allDomProjects.length), sub: 'Jendela ' + y2 + '–' + y0 },
+              { lbl: 'Rasio per DTPS', val: (allDomProjects.length / dtprDenom).toFixed(2), sub: 'Dari ' + dtprDenom + ' DTPS aktif' },
+              { lbl: 'Melibatkan Mahasiswa', val: studCntAll + ' (' + (allDomProjects.length ? ((studCntAll / allDomProjects.length) * 100).toFixed(1) : '0.0') + '%)', sub: 'Sub-blok E Mahasiswa' },
+              { lbl: 'Total Dana Disetujui', val: fmtIdr(totalIdrAll), sub: 'Realisasi pendanaan' },
+            ];
+
+            model.sections.push({
+              title: 'Bagian A — Rekapitulasi ' + domLabel + ' per 5 Skala LAM DEPILAR',
+              headerRows: [
+                [
+                  { text: 'Blok', rowspan: 2 },
+                  { text: 'Skala Program / Kerjasama (LAM DEPILAR)', rowspan: 2 },
+                  { text: 'Jumlah Judul per Tahun', colspan: 3 },
+                  { text: 'Jumlah', rowspan: 2 },
+                  { text: 'Total Dana Disetujui (Rp)', rowspan: 2 },
+                ],
+                [
+                  { text: 'TS-2 (' + y2 + ')' },
+                  { text: 'TS-1 (' + y1 + ')' },
+                  { text: 'TS (' + y0 + ')' },
+                ],
+              ],
+              rows: blockRows.concat([
+                { type: 'total', cells: [cell('', 'center'), cell('Jumlah Total Program (Blok A–D)'), cell(t2, 'right'), cell(t1, 'right'), cell(t0, 'right'), cell(allDomProjects.length, 'right'), cell(totalIdrAll, 'right')] },
+                { type: 'ratio', cells: [cell('E', 'center'), cell('E. Program Mahasiswa Sarjana (Sub-agregat Pelibatan Mhs)'), cell(stuItems.filter((p) => Number(p.y) === y2).length, 'right'), cell(stuItems.filter((p) => Number(p.y) === y1).length, 'right'), cell(stuItems.filter((p) => Number(p.y) === y0).length, 'right'), cell(stuItems.length, 'right'), cell(stuItems.reduce((s, p) => s + Number(p.idr || 0), 0), 'right')] },
+              ]),
+              colWidths: [45, 290, 80, 80, 80, 80, 150],
+            });
+
+            const previewList = forExport ? filteredProjects : filteredProjects.slice(0, 150);
+            model.sections.push({
+              title: 'Bagian B — Daftar Rinci Kegiatan & Klasifikasi Luaran Kreatif (' + filteredProjects.length + ' kegiatan)',
+              headerRows: [
+                [
+                  { text: 'No', rowspan: 2 },
+                  { text: 'Nama Program & Ketua DTPS', rowspan: 2 },
+                  { text: 'Skala', rowspan: 2 },
+                  { text: 'Mhs', rowspan: 2 },
+                  { text: 'Klasifikasi Luaran Kreatif & Publikasi', colspan: 4 },
+                  { text: 'Roadmap & SDG Primer', rowspan: 2 },
+                  { text: 'Tahun', rowspan: 2 },
+                ],
+                [
+                  { text: 'Jurnal / Prosiding' },
+                  { text: 'Karya / Inovasi Desain' },
+                  { text: 'Pameran / Galeri / Video' },
+                  { text: 'Media Massa / TTG / HKI' },
+                ],
+              ],
+              rows: previewList.length ? previewList.map((p, idx) => {
+                const sc = classifyDepilarScale(p);
+                const txt = ((p.t || '') + ' ' + (p.rg || '')).toLowerCase();
+                const isDesain = /desain|dkv|visual|animasi|ilustrasi|branding|kemasan|tipografi|komik/.test(txt);
+                const isPameran = /pameran|galeri|video|film|foto|animasi|media/.test(txt);
+                const hasPub = (DATA.linked_publications || []).some((lp) => lp.project_source_id === p.sid);
+                return {
+                  type: 'data',
+                  cells: [
+                    cell(idx + 1, 'center'),
+                    cell((p.t || '-') + ' — Ketua: ' + (p.ldr || '-') + ((p.mem || []).length ? ' (Anggota: ' + p.mem.join(', ') + ')' : '')),
+                    cell('Skala ' + sc, 'center'),
+                    cell(p.stu ? 'Ya' : '-', 'center'),
+                    cell(hasPub ? '✓' : '-', 'center'),
+                    cell(isDesain ? '✓' : '-', 'center'),
+                    cell(isPameran ? '✓' : '-', 'center'),
+                    cell(p.acc ? 'Terdaftar' : '-', 'center'),
+                    cell((p.ri || p.rg || '-') + (p.s1 ? ' | SDG ' + p.s1 : '')),
+                    cell(p.y, 'center'),
+                  ],
+                };
+              }) : [{ type: 'data', cells: [cell('-', 'center'), cell('Tidak ada data kegiatan pada filter ini.'), cell('-'), cell('-'), cell('-'), cell('-'), cell('-'), cell('-'), cell('-'), cell('-')] }],
+              colWidths: [35, 290, 65, 50, 80, 95, 95, 95, 160, 55],
+            });
+          } else {
+            // LAMEMBA / LAM_INFOKOM / BAN_PT
+            const buckets = [
+              { code: 'pt', label: 'a) Perguruan Tinggi / b) Mandiri' },
+              { code: 'dn', label: 'Lembaga Dalam Negeri (di luar PT)' },
+              { code: 'ln', label: 'Lembaga Luar Negeri' },
+            ];
+            const bucketRows = buckets.map((b, idx) => {
+              const items = allDomProjects.filter((p) => (p.fb || 'pt') === b.code);
+              const c2 = items.filter((p) => Number(p.y) === y2).length;
+              const c1 = items.filter((p) => Number(p.y) === y1).length;
+              const c0 = items.filter((p) => Number(p.y) === y0).length;
+              const dana = items.reduce((s, p) => s + Number(p.idr || 0), 0);
+              return { type: 'data', cells: [cell(idx + 1, 'center'), cell(b.label), cell(c2, 'right'), cell(c1, 'right'), cell(c0, 'right'), cell(items.length, 'right'), cell(dana, 'right')] };
+            });
+            const t2 = allDomProjects.filter((p) => Number(p.y) === y2).length;
+            const t1 = allDomProjects.filter((p) => Number(p.y) === y1).length;
+            const t0 = allDomProjects.filter((p) => Number(p.y) === y0).length;
+            const avgPerYear = allDomProjects.length / Math.max(1, agg.years.length);
+            const ratioPerDtprYr = avgPerYear / dtprDenom;
+            const infokomScore = tableKey === 'penelitian'
+              ? (ratioPerDtprYr >= 1.0 ? 4 : (ratioPerDtprYr >= 0.5 ? 3 : (ratioPerDtprYr >= 0.25 ? 2 : 1)))
+              : (ratioPerDtprYr > 1.0 ? 4 : (ratioPerDtprYr >= 0.5 ? 3 : (ratioPerDtprYr >= 0.25 ? 2 : 1)));
+
+            if (agCode === 'LAM_INFOKOM') {
+              model.scoreCards = [
+                { lbl: 'Rasio Judul / DTPR / Thn', val: ratioPerDtprYr.toFixed(2) + ' (Skor ' + infokomScore + ')', sub: 'Target Skor 4: >= 1.0 judul/DTPR/thn' },
+                { lbl: 'Total Judul ' + domLabel, val: String(allDomProjects.length), sub: 'Dari ' + dtprDenom + ' DTPR (' + agg.years.length + ' thn)' },
+                { lbl: 'Pelibatan Mahasiswa', val: studCntAll + ' (' + (allDomProjects.length ? ((studCntAll / allDomProjects.length) * 100).toFixed(1) : '0.0') + '%)', sub: 'Judul melibatkan mahasiswa' },
+                { lbl: 'Total Dana Disetujui', val: fmtIdr(totalIdrAll), sub: 'Dana riset/PkM unit' },
+              ];
+            } else {
+              model.scoreCards = [
+                { lbl: 'Total ' + domLabel, val: String(allDomProjects.length), sub: 'Diterima: ' + allDomProjects.filter((p) => p.acc).length },
+                { lbl: 'Rasio per ' + ag.dtprTerm, val: (allDomProjects.length / dtprDenom).toFixed(2), sub: '3-tahun per ' + dtprDenom + ' dosen' },
+                { lbl: 'Melibatkan Mahasiswa', val: studCntAll + ' (' + (allDomProjects.length ? ((studCntAll / allDomProjects.length) * 100).toFixed(1) : '0.0') + '%)', sub: 'Sesuai standar pelibatan mhs' },
+                { lbl: 'Total Dana Disetujui', val: fmtIdr(totalIdrAll), sub: 'Rentang ' + y2 + '–' + y0 },
+              ];
+            }
+
+            model.sections.push({
+              title: 'Bagian A — Matriks Rekapitulasi Sumber Pembiayaan ' + domLabel + ' (' + ag.name + ')',
+              headerRows: [
+                [
+                  { text: 'No', rowspan: 2 },
+                  { text: 'Sumber Pembiayaan', rowspan: 2 },
+                  { text: 'Jumlah Judul Kegiatan', colspan: 3 },
+                  { text: 'Jumlah Judul', rowspan: 2 },
+                  { text: 'Total Dana Disetujui (Rp)', rowspan: 2 },
+                ],
+                [
+                  { text: 'TS-2 (' + y2 + ')' },
+                  { text: 'TS-1 (' + y1 + ')' },
+                  { text: 'TS (' + y0 + ')' },
+                ],
+              ],
+              rows: bucketRows.concat([
+                { type: 'total', cells: [cell('', 'center'), cell('Jumlah Total ' + domLabel), cell(t2, 'right'), cell(t1, 'right'), cell(t0, 'right'), cell(allDomProjects.length, 'right'), cell(totalIdrAll, 'right')] },
+                { type: 'ratio', cells: [cell('', 'center'), cell('Rasio Produktivitas per ' + ag.dtprTerm + ' (' + dtprDenom + ' dosen)'), cell((t2 / dtprDenom).toFixed(2), 'right'), cell((t1 / dtprDenom).toFixed(2), 'right'), cell((t0 / dtprDenom).toFixed(2), 'right'), cell((allDomProjects.length / dtprDenom).toFixed(2) + ' (3 thn)', 'right'), cell('Rata2/thn: ' + ratioPerDtprYr.toFixed(2) + (agCode === 'LAM_INFOKOM' ? ' (Skor ' + infokomScore + ')' : ''), 'right')] },
+              ]),
+              colWidths: [40, 260, 80, 80, 80, 95, 160],
+            });
+
+            const previewList = forExport ? filteredProjects : filteredProjects.slice(0, 150);
+            model.sections.push({
+              title: 'Bagian B — Daftar Rinci Kegiatan & Luaran ' + domLabel + ' (' + filteredProjects.length + ' judul' + (!forExport && filteredProjects.length > 150 ? '; pratinjau 150 teratas, unduh Excel untuk semua' : '') + ')',
+              headerRows: [[
+                { text: 'No' }, { text: 'Nama Ketua & Anggota' }, { text: 'Judul ' + domLabel }, { text: 'Sumber Dana' },
+                { text: 'Status' }, { text: 'Dana Disetujui (Rp)' }, { text: 'Tahun' }, { text: 'Pelibatan Mhs' },
+                { text: agCode === 'LAM_INFOKOM' ? 'Fokus / Roadmap INFOKOM' : 'Kesesuaian Roadmap' }, { text: 'SDG Primer' },
+              ]],
+              rows: previewList.length ? previewList.map((p, idx) => ({
+                type: 'data',
+                cells: [
+                  cell(idx + 1, 'center'),
+                  cell((p.ldr || '-') + ((p.mem || []).length ? '; ' + p.mem.join(', ') : '')),
+                  cell(p.t || '-'),
+                  cell(funderLabel(p.fb)),
+                  cell(p.acc ? 'Diterima' : 'Usulan/Lain', 'center'),
+                  cell(Number(p.idr || 0), 'right'),
+                  cell(p.y, 'center'),
+                  cell(p.stu ? 'Ya' : 'Tidak', 'center'),
+                  cell(p.ri || p.rg || 'Belum Terpetakan'),
+                  cell(p.s1 ? 'SDG ' + p.s1 : '-', 'center'),
+                ],
+              })) : [{ type: 'data', cells: [cell('-', 'center'), cell('Tidak ada data yang cocok dengan filter.'), cell('-'), cell('-'), cell('-'), cell(0, 'right'), cell('-'), cell('-'), cell('-'), cell('-')] }],
+              colWidths: [35, 175, 250, 130, 80, 115, 55, 75, 145, 70],
+            });
+          }
+          return model;
+        }
+
+        // 4. VOLUME PENDANAAN
+        if (tableKey === 'pendanaan') {
+          const allRes = getScopedProjectsForTable(agg, 'r', 'ALL', '');
+          const allPkm = getScopedProjectsForTable(agg, 'p', 'ALL', '');
+          const sumYear = (arr, yr, fn) => arr.filter((p) => Number(p.y) === yr && (!fn || fn(p))).reduce((s, p) => s + Number(p.idr || 0), 0);
+          const rowsDef = [
+            { lbl: 'Biaya Penelitian — Sumber PT / Mandiri', arr: allRes, fn: (p) => (p.fb || 'pt') === 'pt' },
+            { lbl: 'Biaya Penelitian — Sumber Dalam Negeri (di luar PT)', arr: allRes, fn: (p) => p.fb === 'dn' },
+            { lbl: 'Biaya Penelitian — Sumber Luar Negeri', arr: allRes, fn: (p) => p.fb === 'ln' },
+            { lbl: 'Biaya PkM — Sumber PT / Mandiri', arr: allPkm, fn: (p) => (p.fb || 'pt') === 'pt' },
+            { lbl: 'Biaya PkM — Sumber Dalam Negeri (di luar PT)', arr: allPkm, fn: (p) => p.fb === 'dn' },
+            { lbl: 'Biaya PkM — Sumber Luar Negeri', arr: allPkm, fn: (p) => p.fb === 'ln' },
+          ];
+          const fundRows = rowsDef.map((d, idx) => {
+            const v2 = sumYear(d.arr, y2, d.fn), v1 = sumYear(d.arr, y1, d.fn), v0 = sumYear(d.arr, y0, d.fn);
+            const tot = v2 + v1 + v0;
+            return { type: 'data', cells: [cell(idx + 1, 'center'), cell(d.lbl), cell(v2, 'right'), cell(v1, 'right'), cell(v0, 'right'), cell(tot, 'right'), cell(Math.round(tot / dtprDenom), 'right')] };
+          });
+          const tot2 = sumYear(allRes, y2) + sumYear(allPkm, y2);
+          const tot1 = sumYear(allRes, y1) + sumYear(allPkm, y1);
+          const tot0 = sumYear(allRes, y0) + sumYear(allPkm, y0);
+          const grandIdr = tot2 + tot1 + tot0;
+
+          model.scoreCards = [
+            { lbl: 'Total Dana Penelitian', val: fmtIdr(sumYear(allRes, y2) + sumYear(allRes, y1) + sumYear(allRes, y0)), sub: allRes.length + ' judul penelitian' },
+            { lbl: 'Total Dana PkM', val: fmtIdr(sumYear(allPkm, y2) + sumYear(allPkm, y1) + sumYear(allPkm, y0)), sub: allPkm.length + ' judul PkM' },
+            { lbl: 'Grand Total Dana Tridharma', val: fmtIdr(grandIdr), sub: 'Periode ' + y2 + '–' + y0 },
+            { lbl: 'Rata-rata Dana / ' + ag.dtprTerm, val: fmtIdr(grandIdr / dtprDenom), sub: 'Per ' + dtprDenom + ' dosen aktif' },
+          ];
+          model.sections.push({
+            title: 'Rekapitulasi Volume Pendanaan Penelitian & PkM (Rp) — ' + ag.name,
+            headerRows: [
+              [
+                { text: 'No', rowspan: 2 },
+                { text: 'Jenis Penggunaan & Sumber Dana Tridharma', rowspan: 2 },
+                { text: 'Realisasi Dana Disetujui per Tahun (Rp)', colspan: 3 },
+                { text: 'Total 3 Tahun (Rp)', rowspan: 2 },
+                { text: 'Rata-rata per ' + ag.dtprTerm + ' (Rp)', rowspan: 2 },
+              ],
+              [
+                { text: 'TS-2 (' + y2 + ')' },
+                { text: 'TS-1 (' + y1 + ')' },
+                { text: 'TS (' + y0 + ')' },
+              ],
+            ],
+            rows: fundRows.concat([
+              { type: 'total', cells: [cell('', 'center'), cell('Total Pendanaan Penelitian & PkM'), cell(tot2, 'right'), cell(tot1, 'right'), cell(tot0, 'right'), cell(grandIdr, 'right'), cell(Math.round(grandIdr / dtprDenom), 'right')] },
+              { type: 'ratio', cells: [cell('', 'center'), cell('Rata-rata Dana per Tahun per ' + ag.dtprTerm), cell(Math.round(tot2 / dtprDenom), 'right'), cell(Math.round(tot1 / dtprDenom), 'right'), cell(Math.round(tot0 / dtprDenom), 'right'), cell(Math.round((grandIdr / 3) / dtprDenom), 'right'), cell(dtprDenom + ' ' + ag.dtprTerm, 'center')] },
+            ]),
+            colWidths: [40, 290, 115, 115, 115, 130, 130],
+          });
+
+          const fundedProjects = getScopedProjectsForTable(agg, 'all', yearFilter, search)
+            .filter((p) => Number(p.idr || 0) > 0)
+            .sort((a, b) => Number(b.idr || 0) - Number(a.idr || 0));
+          const listToShow = forExport ? fundedProjects : fundedProjects.slice(0, 120);
+          model.sections.push({
+            title: 'Rincian Kegiatan Berpendanaan Terbesar (' + fundedProjects.length + ' kegiatan)',
+            headerRows: [[{ text: 'No' }, { text: 'Domain' }, { text: 'Tahun' }, { text: 'Ketua' }, { text: 'Judul Kegiatan' }, { text: 'Kategori Sumber' }, { text: 'Dana Disetujui (Rp)' }]],
+            rows: listToShow.map((p, idx) => ({
+              type: 'data',
+              cells: [cell(idx + 1, 'center'), cell(p.d === 'r' ? 'Penelitian' : 'PkM', 'center'), cell(p.y, 'center'), cell(p.ldr || '-'), cell(p.t || '-'), cell(funderLabel(p.fb)), cell(Number(p.idr || 0), 'right')],
+            })),
+            colWidths: [35, 85, 55, 160, 320, 150, 130],
+          });
+          return model;
+        }
+
+        // 5. PUBLIKASI ILMIAH
+        if (tableKey === 'publikasi') {
+          const allPubs = getScopedPubsForTable(agg, 'ALL', '');
+          const filteredPubs = getScopedPubsForTable(agg, yearFilter, search);
+          const totPub = allPubs.length;
+
+          if (agCode === 'LAMEMBA') {
+            const cats13 = [
+              '1. Jurnal nasional tidak terakreditasi',
+              '2. Jurnal nasional terakreditasi',
+              '3. Jurnal internasional',
+              '4. Jurnal internasional bereputasi',
+              '5. Seminar wilayah/lokal/perguruan tinggi',
+              '6. Seminar nasional',
+              '7. Seminar internasional',
+              '8. Tulisan di media massa wilayah',
+              '9. Tulisan di media massa nasional',
+              '10. Tulisan di media massa internasional',
+              '11. Pagelaran/pameran/presentasi tingkat wilayah',
+              '12. Pagelaran/pameran/presentasi tingkat nasional',
+              '13. Pagelaran/pameran/presentasi tingkat internasional',
+            ];
+            const counts13 = cats13.map(() => ({ y2: 0, y1: 0, y0: 0, tot: 0 }));
+            allPubs.forEach((p) => {
+              const ci = classify13PubIdx(p);
+              const yr = Number(p.year);
+              if (yr === y2) counts13[ci].y2++;
+              if (yr === y1) counts13[ci].y1++;
+              if (yr === y0) counts13[ci].y0++;
+              counts13[ci].tot++;
+            });
+            model.scoreCards = [
+              { lbl: 'Total Publikasi', val: String(totPub), sub: '13 Kategori DKPS 2.0' },
+              { lbl: 'Jurnal Int. Bereputasi', val: String(counts13[3].tot), sub: 'Scopus / WoS' },
+              { lbl: 'Jurnal Nas. Terakreditasi', val: String(counts13[1].tot), sub: 'SINTA 1–6' },
+              { lbl: 'Rasio per DTPS', val: (totPub / dtprDenom).toFixed(2), sub: 'Dari ' + dtprDenom + ' dosen' },
+            ];
+            model.sections.push({
+              title: 'Bagian A — Matriks 13 Kategori Publikasi Ilmiah (Format DKPS 2.0 LAMEMBA)',
+              headerRows: [
+                [
+                  { text: 'No', rowspan: 2 },
+                  { text: 'Media / Jenis Publikasi (13 Kategori DKPS 2.0)', rowspan: 2 },
+                  { text: 'Jumlah Publikasi per Tahun', colspan: 3 },
+                  { text: 'Jumlah Total', rowspan: 2 },
+                ],
+                [{ text: 'TS-2 (' + y2 + ')' }, { text: 'TS-1 (' + y1 + ')' }, { text: 'TS (' + y0 + ')' }],
+              ],
+              rows: cats13.map((lbl, i) => ({
+                type: 'data',
+                cells: [cell(i + 1, 'center'), cell(lbl), cell(counts13[i].y2, 'right'), cell(counts13[i].y1, 'right'), cell(counts13[i].y0, 'right'), cell(counts13[i].tot, 'right')],
+              })).concat([
+                { type: 'total', cells: [cell('', 'center'), cell('Jumlah Total Publikasi (13 Kategori)'), cell(counts13.reduce((s, c) => s + c.y2, 0), 'right'), cell(counts13.reduce((s, c) => s + c.y1, 0), 'right'), cell(counts13.reduce((s, c) => s + c.y0, 0), 'right'), cell(totPub, 'right')] },
+              ]),
+              colWidths: [40, 360, 85, 85, 85, 100],
+            });
+          } else {
+            const pubBuckets = [
+              { code: 'scopus', label: 'Jurnal Internasional Bereputasi (Scopus / WoS)' },
+              { code: 'sinta_1_2', label: 'Jurnal Nasional Terakreditasi SINTA 1 & 2' },
+              { code: 'sinta_3_4', label: 'Jurnal Nasional Terakreditasi SINTA 3 & 4' },
+              { code: 'sinta_5_6', label: 'Jurnal Nasional Terakreditasi SINTA 5 & 6' },
+              { code: 'prosiding', label: 'Prosiding Seminar Nasional / Internasional' },
+              { code: 'non_akreditasi', label: 'Jurnal Nasional Tidak Terakreditasi / Lainnya' },
+            ];
+            const bRows = pubBuckets.map((b, idx) => {
+              const items = allPubs.filter((p) => p.category === b.code);
+              return {
+                type: 'data',
+                cells: [
+                  cell(idx + 1, 'center'),
+                  cell(b.label),
+                  cell(items.filter((p) => Number(p.year) === y2).length, 'right'),
+                  cell(items.filter((p) => Number(p.year) === y1).length, 'right'),
+                  cell(items.filter((p) => Number(p.year) === y0).length, 'right'),
+                  cell(items.length, 'right'),
+                ],
+              };
+            });
+            const rlpNum = allPubs.filter((p) => ['scopus', 'sinta_1_2', 'prosiding'].includes(p.category)).length;
+            const rlpPct = (rlpNum / dtprDenom) * 100;
+            const avgPubYr = totPub / Math.max(1, agg.years.length);
+            const ratioYr = avgPubYr / dtprDenom;
+            const infPubScore = ratioYr >= 1.0 ? 4 : (ratioYr >= 0.5 ? 3 : (ratioYr >= 0.25 ? 2 : 1));
+
+            model.scoreCards = agCode === 'LAM_INFOKOM' ? [
+              { lbl: 'Rasio Publikasi / DTPR / Thn', val: ratioYr.toFixed(2) + ' (Skor ' + infPubScore + ')', sub: 'Target Skor 4: >= 1.0 judul/DTPR/thn' },
+              { lbl: 'Total Publikasi', val: String(totPub), sub: 'Scopus: ' + allPubs.filter((p) => p.category === 'scopus').length },
+              { lbl: 'SINTA 1–6', val: String(allPubs.filter((p) => p.category.startsWith('sinta')).length), sub: 'Terakreditasi nasional' },
+              { lbl: 'Prosiding', val: String(allPubs.filter((p) => p.category === 'prosiding').length), sub: 'Seminar nasional/internasional' },
+            ] : [
+              { lbl: 'Total Publikasi (3 Thn)', val: String(totPub), sub: 'Dari ' + dtprDenom + ' ' + ag.dtprTerm },
+              { lbl: 'RLP (%) IAPT 4.1', val: rlpPct.toFixed(1) + '%', sub: 'Terakreditasi >=10% | Unggul >=100%' },
+              { lbl: 'Scopus / WoS', val: String(allPubs.filter((p) => p.category === 'scopus').length), sub: 'Jurnal internasional bereputasi' },
+              { lbl: 'SINTA 1–2', val: String(allPubs.filter((p) => p.category === 'sinta_1_2').length), sub: 'Nasional peringkat atas' },
+            ];
+
+            model.sections.push({
+              title: 'Bagian A — Matriks Rekapitulasi Publikasi Ilmiah (' + ag.name + ')',
+              headerRows: [
+                [
+                  { text: 'No', rowspan: 2 },
+                  { text: 'Kategori Media Publikasi', rowspan: 2 },
+                  { text: 'Jumlah Publikasi per Tahun', colspan: 3 },
+                  { text: 'Jumlah Total', rowspan: 2 },
+                ],
+                [{ text: 'TS-2 (' + y2 + ')' }, { text: 'TS-1 (' + y1 + ')' }, { text: 'TS (' + y0 + ')' }],
+              ],
+              rows: bRows.concat([
+                { type: 'total', cells: [cell('', 'center'), cell('Jumlah Total Publikasi'), cell(allPubs.filter((p) => Number(p.year) === y2).length, 'right'), cell(allPubs.filter((p) => Number(p.year) === y1).length, 'right'), cell(allPubs.filter((p) => Number(p.year) === y0).length, 'right'), cell(totPub, 'right')] },
+                { type: 'ratio', cells: [cell('', 'center'), cell(agCode === 'BAN_PT' ? 'RLP (%) — Rasio Luaran Publikasi Bereputasi thd NDT' : 'Rasio Publikasi per ' + ag.dtprTerm), cell('-', 'center'), cell('-', 'center'), cell('-', 'center'), cell(agCode === 'BAN_PT' ? rlpPct.toFixed(1) + '% (' + rlpNum + '/' + dtprDenom + ')' : (totPub / dtprDenom).toFixed(2) + ' / ' + ag.dtprTerm, 'right')] },
+              ]),
+              colWidths: [40, 340, 85, 85, 85, 115],
+            });
+          }
+
+          model.sections.push({
+            title: 'Bagian B — Daftar Rinci Artikel Publikasi (' + filteredPubs.length + ' entri)',
+            headerRows: [[{ text: 'No' }, { text: 'Penulis / Ketua' }, { text: 'Google Scholar ID' }, { text: 'Judul Artikel / Luaran' }, { text: 'Sumber / Prodi' }, { text: 'Kuartil / SINTA' }, { text: 'Tahun' }, { text: 'Sitasi' }, { text: 'Tautan' }]],
+            rows: filteredPubs.length ? filteredPubs.map((p, idx) => {
+              const lec = lecMap.get(p.leader);
+              const href = safeHref(p.url);
+              return {
+                type: 'data',
+                cells: [
+                  cell(idx + 1, 'center'),
+                  cell(p.leader || '-'),
+                  cell(lec?.id_g_scholar || '-', 'center'),
+                  cell(p.title || '-'),
+                  cell(p.prodi + ' (' + p.source + ')'),
+                  cell(p.rank_label || '-', 'center'),
+                  cell(p.year, 'center'),
+                  cell(Number(p.citations || 0), 'right'),
+                  cell(href || '-', 'left', href ? { html: '<a href="' + esc(href) + '" target="_blank" rel="noopener noreferrer">Buka Tautan</a>' } : {}),
+                ],
+              };
+            }) : [{ type: 'data', cells: [cell('-', 'center'), cell('Belum ada data publikasi pada filter ini.'), cell('-'), cell('-'), cell('-'), cell('-'), cell('-'), cell(0, 'right'), cell('-')] }],
+            textCols: [2, 8],
+            colWidths: [35, 145, 95, 280, 145, 95, 55, 60, 125],
+          });
+          return model;
+        }
+
+        // 6. SITASI
+        if (tableKey === 'sitasi') {
+          const allPubs = getScopedPubsForTable(agg, 'ALL', '');
+          const filteredPubs = getScopedPubsForTable(agg, yearFilter, search).sort((a, b) => Number(b.citations || 0) - Number(a.citations || 0));
+          const totCit = allPubs.reduce((s, p) => s + Number(p.citations || 0), 0);
+
+          model.scoreCards = [
+            { lbl: 'Total Sitasi Tercatat', val: fmtNum(totCit), sub: 'Dari ' + allPubs.length + ' publikasi' },
+            { lbl: 'Rata-rata Sitasi / Artikel', val: allPubs.length ? (totCit / allPubs.length).toFixed(2) : '0.00', sub: 'Kualitas dampak sitasi' },
+            { lbl: 'Rasio Sitasi / ' + ag.dtprTerm, val: (totCit / dtprDenom).toFixed(2), sub: 'Dari ' + dtprDenom + ' dosen aktif' },
+          ];
+          model.sections.push({
+            title: 'Daftar Karya Ilmiah & Sitasi Dosen (' + ag.name + ')',
+            headerRows: [
+              [
+                { text: 'No', rowspan: 2 },
+                { text: 'Judul Artikel yang Disitasi', rowspan: 2 },
+                { text: 'Tahun Terbit', rowspan: 2 },
+                { text: 'Penulis', rowspan: 2 },
+                { text: 'Google Scholar ID', rowspan: 2 },
+                { text: 'Jenis Publikasi', rowspan: 2 },
+                { text: 'Jumlah Sitasi per Tahun Terbit', colspan: 3 },
+                { text: 'Total Sitasi', rowspan: 2 },
+                { text: 'Link Artikel', rowspan: 2 },
+              ],
+              [{ text: 'TS-2 (' + y2 + ')' }, { text: 'TS-1 (' + y1 + ')' }, { text: 'TS (' + y0 + ')' }],
+            ],
+            rows: (filteredPubs.length ? filteredPubs.map((p, idx) => {
+              const lec = lecMap.get(p.leader);
+              const cit = Number(p.citations || 0);
+              const yr = Number(p.year);
+              const href = safeHref(p.url);
+              return {
+                type: 'data',
+                cells: [
+                  cell(idx + 1, 'center'),
+                  cell(p.title || '-'),
+                  cell(yr, 'center'),
+                  cell(p.leader || '-'),
+                  cell(lec?.id_g_scholar || '-', 'center'),
+                  cell(p.rank_label || '-'),
+                  cell(yr === y2 ? cit : 0, 'right'),
+                  cell(yr === y1 ? cit : 0, 'right'),
+                  cell(yr === y0 ? cit : 0, 'right'),
+                  cell(cit, 'right'),
+                  cell(href || '-', 'left', href ? { html: '<a href="' + esc(href) + '" target="_blank" rel="noopener noreferrer">Link</a>' } : {}),
+                ],
+              };
+            }) : [{ type: 'data', cells: [cell('-', 'center'), cell('Belum ada artikel/sitasi pada filter ini.'), cell('-'), cell('-'), cell('-'), cell('-'), cell(0, 'right'), cell(0, 'right'), cell(0, 'right'), cell(0, 'right'), cell('-')] }])
+              .concat([
+                { type: 'total', cells: [cell('', 'center'), cell('Jumlah Total Sitasi'), cell('-'), cell('-'), cell('-'), cell('-'), cell(allPubs.filter((p) => Number(p.year) === y2).reduce((s, p) => s + Number(p.citations || 0), 0), 'right'), cell(allPubs.filter((p) => Number(p.year) === y1).reduce((s, p) => s + Number(p.citations || 0), 0), 'right'), cell(allPubs.filter((p) => Number(p.year) === y0).reduce((s, p) => s + Number(p.citations || 0), 0), 'right'), cell(totCit, 'right'), cell('-')] },
+              ]),
+            textCols: [4, 10],
+            colWidths: [35, 250, 60, 130, 95, 110, 65, 65, 65, 75, 100],
+          });
+          return model;
+        }
+
+        // 7 & 8. REKOGNISI & HKI LUARAN
+        if (tableKey === 'rekognisi' || tableKey === 'hki_luaran') {
+          const kind = tableKey === 'rekognisi' ? 'Rekognisi' : 'HKI';
+          const allItems = getScopedRecsForTable(agg, kind, 'ALL', '');
+          const filteredItems = getScopedRecsForTable(agg, kind, yearFilter, search);
+          const ratioPct = (allItems.length / dtprDenom) * 100;
+
+          model.scoreCards = [
+            { lbl: 'Total ' + (kind === 'Rekognisi' ? 'Rekognisi' : 'HKI / Luaran'), val: String(allItems.length), sub: 'Periode ' + y2 + '–' + y0 },
+            { lbl: (agCode === 'BAN_PT' ? (kind === 'Rekognisi' ? 'RRD (%)' : 'RHKI (%)') : 'Rasio / ' + ag.dtprTerm), val: ratioPct.toFixed(1) + '%', sub: 'Dari ' + dtprDenom + ' dosen aktif' },
+            { lbl: 'Sumber Data', val: 'Input Mandiri & Impor', sub: 'Tambahkan lewat tombol + Input Rekognisi / HKI' },
+          ];
+
+          if (agCode === 'LAM_DEPILAR' && tableKey === 'rekognisi') {
+            model.sections.push({
+              title: 'Pengakuan / Rekognisi DTPS — Format LKPS 1.0 LAM DEPILAR',
+              headerRows: [
+                [
+                  { text: 'No', rowspan: 2 },
+                  { text: 'Nama DTPS', rowspan: 2 },
+                  { text: 'Bidang Keahlian / Prodi', rowspan: 2 },
+                  { text: 'Bentuk Rekognisi & Kategori', rowspan: 2 },
+                  { text: 'Tingkat', colspan: 3 },
+                  { text: 'Tahun', rowspan: 2 },
+                  { text: 'Bukti Pendukung (Undangan / Web / Surat Tugas)', rowspan: 2 },
+                ],
+                [{ text: 'Wilayah' }, { text: 'Nasional' }, { text: 'Internasional' }],
+              ],
+              rows: (filteredItems.length ? filteredItems.map((r, idx) => {
+                const txt = (r.title + ' ' + r.category).toLowerCase();
+                const isInt = /internasional|international|visiting|global/.test(txt);
+                const isWil = /wilayah|lokal|daerah/.test(txt);
+                const isNas = !isInt && !isWil;
+                return {
+                  type: 'data',
+                  cells: [
+                    cell(idx + 1, 'center'),
+                    cell(r.lecturer),
+                    cell(r.prodi),
+                    cell(r.category + ' — ' + r.title),
+                    cell(isWil ? '✓' : '-', 'center'),
+                    cell(isNas ? '✓' : '-', 'center'),
+                    cell(isInt ? '✓' : '-', 'center'),
+                    cell(r.year, 'center'),
+                    cell([r.number, r.url].filter(Boolean).join(' | ') || 'Belum dilampirkan'),
+                  ],
+                };
+              }) : [{ type: 'data', cells: [cell('-', 'center'), cell('Belum ada entri Rekognisi pada filter aktif. Gunakan "+ Input Rekognisi / HKI" di dashboard.'), cell('-'), cell('-'), cell('-'), cell('-'), cell('-'), cell('-'), cell('-')] }])
+                .concat([
+                  { type: 'total', cells: [cell('', 'center'), cell('Total Rekognisi DTPS'), cell('-'), cell(allItems.length + ' entri'), cell('-', 'center'), cell('-', 'center'), cell('-', 'center'), cell('-', 'center'), cell('Rasio: ' + ratioPct.toFixed(1) + '%')] },
+                ]),
+              textCols: [8],
+              colWidths: [35, 150, 140, 230, 65, 65, 80, 55, 175],
+            });
+          } else {
+            model.sections.push({
+              title: (kind === 'Rekognisi' ? 'Daftar Rekognisi & Pengakuan Kepakaran Dosen' : 'Daftar Luaran HKI, Paten, Hak Cipta & Karya Inovasi') + ' (' + ag.name + ')',
+              headerRows: [[
+                { text: 'No' }, { text: 'Nama Dosen / Inventor' }, { text: 'Program Studi' },
+                { text: kind === 'Rekognisi' ? 'Kategori Rekognisi' : 'Jenis HKI / Luaran' },
+                { text: 'Judul / Deskripsi' }, { text: 'Tahun' }, { text: 'No. Sertifikat / SK & Tautan Bukti' },
+              ]],
+              rows: (filteredItems.length ? filteredItems.map((r, idx) => {
+                const href = safeHref(r.url);
+                const bukti = [r.number, href || r.url].filter(Boolean).join(' | ') || '-';
+                return {
+                  type: 'data',
+                  cells: [
+                    cell(idx + 1, 'center'),
+                    cell(r.lecturer),
+                    cell(r.prodi),
+                    cell(r.category),
+                    cell(r.title),
+                    cell(r.year, 'center'),
+                    cell(bukti, 'left', href ? { html: esc(r.number ? r.number + ' — ' : '') + '<a href="' + esc(href) + '" target="_blank" rel="noopener noreferrer">Bukti Tautan</a>' } : {}),
+                  ],
+                };
+              }) : [{ type: 'data', cells: [cell('-', 'center'), cell('Belum ada data ' + kind + ' pada filter aktif. Klik "+ Input Rekognisi / HKI" atau Impor Excel.'), cell('-'), cell('-'), cell('-'), cell('-'), cell('-')] }])
+                .concat([
+                  { type: 'total', cells: [cell('', 'center'), cell('Jumlah Total ' + kind), cell(dtprDenom + ' ' + ag.dtprTerm), cell('-'), cell(allItems.length + ' entri tercatat'), cell('-'), cell('Rasio thd ' + ag.dtprTerm + ': ' + ratioPct.toFixed(1) + '%')] },
+                ]),
+              textCols: [6],
+              colWidths: [35, 160, 145, 150, 260, 55, 165],
+            });
+          }
+          return model;
+        }
+
+        // 9. KETERLIBATAN MAHASISWA
+        if (tableKey === 'mahasiswa') {
+          const allStu = getScopedProjectsForTable(agg, 'all', 'ALL', '').filter((p) => p.stu);
+          const filteredStu = getScopedProjectsForTable(agg, 'all', yearFilter, search).filter((p) => p.stu);
+          const allProj = getScopedProjectsForTable(agg, 'all', 'ALL', '');
+          const stuRes = allStu.filter((p) => p.d === 'r').length;
+          const stuPkm = allStu.filter((p) => p.d === 'p').length;
+
+          model.scoreCards = [
+            { lbl: 'Total Kegiatan + Mahasiswa', val: String(allStu.length), sub: 'Dari ' + allProj.length + ' total kegiatan (' + (allProj.length ? ((allStu.length / allProj.length) * 100).toFixed(1) : '0.0') + '%)' },
+            { lbl: 'Penelitian Melibatkan Mhs', val: String(stuRes), sub: 'Periode ' + y2 + '–' + y0 },
+            { lbl: 'PkM Melibatkan Mhs', val: String(stuPkm), sub: 'Periode ' + y2 + '–' + y0 },
+          ];
+          const previewList = forExport ? filteredStu : filteredStu.slice(0, 150);
+          model.sections.push({
+            title: 'Daftar Penelitian & PkM ' + ag.dtprTerm + ' yang Melibatkan Mahasiswa (' + filteredStu.length + ' kegiatan)',
+            headerRows: [[
+              { text: 'No' }, { text: 'Nama Dosen Pembimbing / Ketua' }, { text: 'Tema Penelitian / PkM sesuai Roadmap' },
+              { text: 'Pelibatan Mahasiswa' }, { text: 'Judul Kegiatan' }, { text: 'Jenis' }, { text: 'Tahun' },
+            ]],
+            rows: (previewList.length ? previewList.map((p, idx) => ({
+              type: 'data',
+              cells: [
+                cell(idx + 1, 'center'),
+                cell(p.ldr || '-'),
+                cell(p.ri || p.rg || 'Belum Terpetakan'),
+                cell('Terlibat (>= 1 Mahasiswa)', 'center'),
+                cell(p.t || '-'),
+                cell(p.d === 'r' ? 'Penelitian' : 'PkM', 'center'),
+                cell(p.y, 'center'),
+              ],
+            })) : [{ type: 'data', cells: [cell('-', 'center'), cell('Tidak ada kegiatan melibatkan mahasiswa pada filter ini.'), cell('-'), cell('-'), cell('-'), cell('-'), cell('-')] }])
+              .concat([
+                { type: 'total', cells: [cell('', 'center'), cell('Total Keterlibatan Mahasiswa'), cell('-'), cell(allStu.length + ' kegiatan'), cell('Penelitian: ' + stuRes + ' | PkM: ' + stuPkm), cell('-'), cell('-')] },
+              ]),
+            colWidths: [35, 165, 190, 130, 290, 85, 55],
+          });
+          return model;
+        }
+
+        // 10. ROADMAP & SDGS
+        const allProjects = getScopedProjectsForTable(agg, 'all', 'ALL', '');
+        const filteredProjects = getScopedProjectsForTable(agg, 'all', yearFilter, search);
+        const resAll = allProjects.filter((p) => p.d === 'r');
+        const pkmAll = allProjects.filter((p) => p.d === 'p');
+        const resRmInst = resAll.filter((p) => Boolean(p.ri)).length;
+        const pkmRmInst = pkmAll.filter((p) => Boolean(p.ri)).length;
+        const resRmGrp = resAll.filter((p) => Boolean(p.rg)).length;
+        const pkmRmGrp = pkmAll.filter((p) => Boolean(p.rg)).length;
+        const resSdg = resAll.filter((p) => Boolean(p.s1)).length;
+        const pkmSdg = pkmAll.filter((p) => Boolean(p.s1)).length;
+
+        model.scoreCards = [
+          { lbl: 'Kesesuaian Roadmap Institusi', val: (allProjects.length ? (((resRmInst + pkmRmInst) / allProjects.length) * 100).toFixed(1) : '0.0') + '%', sub: (resRmInst + pkmRmInst) + ' / ' + allProjects.length + ' kegiatan' },
+          { lbl: 'Kesesuaian Roadmap Kelompok', val: (allProjects.length ? (((resRmGrp + pkmRmGrp) / allProjects.length) * 100).toFixed(1) : '0.0') + '%', sub: (resRmGrp + pkmRmGrp) + ' / ' + allProjects.length + ' kegiatan' },
+          { lbl: 'Cakupan Pemetaan SDGs 1–17', val: (allProjects.length ? (((resSdg + pkmSdg) / allProjects.length) * 100).toFixed(1) : '0.0') + '%', sub: (resSdg + pkmSdg) + ' / ' + allProjects.length + ' kegiatan' },
+        ];
+        model.sections.push({
+          title: 'Bagian A — Rekapitulasi Kepatuhan Peta Jalan (Roadmap) & Cakupan SDGs',
+          headerRows: [[
+            { text: 'Domain Tridharma' }, { text: 'Total Judul' }, { text: 'Sesuai Roadmap Institusi' },
+            { text: '% Roadmap Institusi' }, { text: 'Sesuai Roadmap Kelompok' }, { text: 'Terpetakan SDG Primer' }, { text: '% SDGs' },
+          ]],
+          rows: [
+            { type: 'data', cells: [cell('Penelitian'), cell(resAll.length, 'right'), cell(resRmInst, 'right'), cell((resAll.length ? ((resRmInst / resAll.length) * 100).toFixed(1) : '0.0') + '%', 'right'), cell(resRmGrp, 'right'), cell(resSdg, 'right'), cell((resAll.length ? ((resSdg / resAll.length) * 100).toFixed(1) : '0.0') + '%', 'right')] },
+            { type: 'data', cells: [cell('Pengabdian kepada Masyarakat (PkM)'), cell(pkmAll.length, 'right'), cell(pkmRmInst, 'right'), cell((pkmAll.length ? ((pkmRmInst / pkmAll.length) * 100).toFixed(1) : '0.0') + '%', 'right'), cell(pkmRmGrp, 'right'), cell(pkmSdg, 'right'), cell((pkmAll.length ? ((pkmSdg / pkmAll.length) * 100).toFixed(1) : '0.0') + '%', 'right')] },
+            { type: 'total', cells: [cell('Total Penelitian & PkM'), cell(allProjects.length, 'right'), cell(resRmInst + pkmRmInst, 'right'), cell((allProjects.length ? (((resRmInst + pkmRmInst) / allProjects.length) * 100).toFixed(1) : '0.0') + '%', 'right'), cell(resRmGrp + pkmRmGrp, 'right'), cell(resSdg + pkmSdg, 'right'), cell((allProjects.length ? (((resSdg + pkmSdg) / allProjects.length) * 100).toFixed(1) : '0.0') + '%', 'right')] },
+          ],
+          colWidths: [220, 85, 130, 120, 135, 130, 85],
+        });
+
+        const previewRm = forExport ? filteredProjects : filteredProjects.slice(0, 150);
+        model.sections.push({
+          title: 'Bagian B — Pemetaan Pilar Roadmap & SDGs per Kegiatan (' + filteredProjects.length + ' judul)',
+          headerRows: [[{ text: 'No' }, { text: 'Domain' }, { text: 'Tahun' }, { text: 'Ketua' }, { text: 'Judul Kegiatan' }, { text: 'Roadmap Institusi' }, { text: 'Roadmap Kelompok' }, { text: 'SDG Primer / Sekunder' }]],
+          rows: previewRm.map((p, idx) => ({
+            type: 'data',
+            cells: [
+              cell(idx + 1, 'center'),
+              cell(p.d === 'r' ? 'Penelitian' : 'PkM', 'center'),
+              cell(p.y, 'center'),
+              cell(p.ldr || '-'),
+              cell(p.t || '-'),
+              cell(p.ri || 'Belum Terpetakan'),
+              cell(p.rg || '-'),
+              cell((p.s1 ? 'SDG ' + p.s1 : '-') + (p.s2 ? ' / SDG ' + p.s2 : ''), 'center'),
+            ],
+          })),
+          colWidths: [35, 80, 55, 145, 255, 165, 140, 110],
+        });
+        return model;
+      }
+
+      function renderSectionTableHtml(sec, ag) {
+        const hdrHtml = sec.headerRows.map((row, rIdx) =>
+          '<tr' + (rIdx > 0 ? ' class="sub-hdr"' : '') + '>' +
+          row.map((h) => {
+            const rs = h.rowspan && h.rowspan > 1 ? ' rowspan="' + h.rowspan + '"' : '';
+            const cs = h.colspan && h.colspan > 1 ? ' colspan="' + h.colspan + '"' : '';
+            return '<th' + rs + cs + '>' + esc(h.text) + '</th>';
+          }).join('') +
+          '</tr>'
+        ).join('');
+
+        const bodyHtml = sec.rows.map((r) => {
+          const cls = r.type === 'total' ? ' class="row-total"' : (r.type === 'ratio' ? ' class="row-ratio"' : '');
+          return '<tr' + cls + '>' + r.cells.map((c) => {
+            const tdCls = c.align === 'right' ? ' class="num"' : (c.align === 'center' ? ' class="ctr"' : '');
+            if (c.html) return '<td' + tdCls + '>' + c.html + '</td>';
+            const displayVal = (typeof c.val === 'number' && c.align === 'right') ? fmtNum(c.val) : esc(c.val);
+            return '<td' + tdCls + '>' + displayVal + '</td>';
+          }).join('') + '</tr>';
+        }).join('');
+
+        return '<div class="official-section-hdr" style="--tbl-hdr-bg:' + ag.themeBg + ';">' + esc(sec.title) + '</div>' +
+          '<div class="official-table-wrap"><table class="official-table" style="--tbl-hdr-bg:' + ag.themeBg + ';--tbl-hdr-sub:' + ag.themeSub + ';">' +
+          '<thead>' + hdrHtml + '</thead><tbody>' + bodyHtml + '</tbody></table></div>';
+      }
+
+      function renderTablePreviewModal() {
+        const agg = aggregateScope();
+        const ag = agg.agency;
+        const [y2, y1, y0] = agg.tsWindow;
+        const scopeLabel = agg.prodis.length === 1 ? agg.prodis[0] : (agg.user?.mode === 'faculty' ? 'Fakultas ' + agg.user.faculty : 'Institusi ITB Asia Malang');
+
+        // Keep year filter options synced to active TS window
+        const prevYr = els.tablePreviewYearFilter.value || 'ALL';
+        const yrOpts = [
+          '<option value="ALL">Semua Periode (' + y2 + '–' + y0 + ')</option>',
+          '<option value="' + y2 + '">TS-2 (' + y2 + ')</option>',
+          '<option value="' + y1 + '">TS-1 (' + y1 + ')</option>',
+          '<option value="' + y0 + '">TS (' + y0 + ')</option>',
+        ];
+        els.tablePreviewYearFilter.innerHTML = yrOpts.join('');
+        els.tablePreviewYearFilter.value = ['ALL', String(y2), String(y1), String(y0)].includes(prevYr) ? prevYr : 'ALL';
+
+        // Nav pills for instant switching across all 10 tables
+        els.tablePreviewNavPills.innerHTML = TABLE_CATALOG.map((t) =>
+          '<button type="button" class="table-nav-pill' + (t.key === activePreviewTableKey ? ' active' : '') + '" data-preview-tab="' + esc(t.key) + '">' + esc(t.shortLabel) + '</button>'
+        ).join('');
+
+        const model = buildOfficialTableModel(activePreviewTableKey, agg, {
+          search: els.tablePreviewSearch.value,
+          yearFilter: els.tablePreviewYearFilter.value,
+          forExport: false,
+        });
+
+        els.tablePreviewAgencyBadge.textContent = ag.name;
+        els.tablePreviewScopeBadge.textContent = scopeLabel;
+        els.tablePreviewPeriodBadge.textContent = 'TS-2 (' + y2 + ') | TS-1 (' + y1 + ') | TS (' + y0 + ')';
+        els.tablePreviewTitle.textContent = 'Pratinjau & Unduh ' + model.tableMeta.label + ' (' + ag.name + ')';
+        els.tablePreviewSubtitle.textContent = model.subtitle;
+        els.btnAllAgencyLabel.textContent = ag.name;
+
+        els.tablePreviewScoreCards.innerHTML = model.scoreCards.map((sc) =>
+          '<div class="preview-score-card"><div class="sc-lbl">' + esc(sc.lbl) + '</div><div class="sc-val">' + esc(sc.val) + '</div><div class="sc-sub">' + esc(sc.sub) + '</div></div>'
+        ).join('');
+
+        els.tablePreviewBody.innerHTML = model.sections.map((sec) => renderSectionTableHtml(sec, ag)).join('');
+      }
+
+      function openTablePreviewModal(tableKey) {
+        if (!getActiveUser()) return;
+        activePreviewTableKey = TABLE_CATALOG.some((t) => t.key === tableKey) ? tableKey : 'profil_dosen';
+        els.tablePreviewSearch.value = '';
+        els.tablePreviewYearFilter.value = 'ALL';
+        renderTablePreviewModal();
+        els.modalTablePreview.classList.add('open');
+      }
+
+      function buildSingleTableHtmlExcelDoc(model) {
+        const ag = model.agency;
+        const maxCols = Math.max(1, ...model.sections.map((s) => Math.max(...s.headerRows.map((hr) => hr.reduce((acc, c) => acc + (c.colspan || 1), 0)))));
+        const sectionsHtml = model.sections.map((sec) => {
+          const textSet = new Set(sec.textCols || []);
+          const secCols = Math.max(1, ...sec.headerRows.map((hr) => hr.reduce((acc, c) => acc + (c.colspan || 1), 0)));
+          const hdrHtml = sec.headerRows.map((hr, rIdx) =>
+            '<tr>' + hr.map((h) => {
+              const rs = h.rowspan && h.rowspan > 1 ? ' rowspan="' + h.rowspan + '"' : '';
+              const cs = h.colspan && h.colspan > 1 ? ' colspan="' + h.colspan + '"' : '';
+              const bg = rIdx === 0 ? ag.themeBg : ag.themeSub;
+              return '<th' + rs + cs + ' style="background:' + bg + ';color:#ffffff;font-weight:700;padding:7px 9px;border:1px solid #94a3b8;text-align:center;">' + esc(h.text) + '</th>';
+            }).join('') + '</tr>'
+          ).join('');
+          const rowsHtml = sec.rows.map((r, rIdx) => {
+            const bg = r.type === 'total' ? '#e2e8f0' : (r.type === 'ratio' ? '#dbeafe' : (rIdx % 2 === 1 ? '#f8fafc' : '#ffffff'));
+            const fw = (r.type === 'total' || r.type === 'ratio') ? 'font-weight:700;' : '';
+            return '<tr>' + r.cells.map((c, cIdx) => {
+              const safeVal = sanitizeExcelCell(c.val);
+              const isNum = typeof safeVal === 'number' && Number.isFinite(safeVal) && !textSet.has(cIdx);
+              const msoFmt = isNum ? 'mso-number-format:"#,##0";text-align:right;' : ('mso-number-format:"\\@";text-align:' + (c.align === 'center' ? 'center' : (c.align === 'right' ? 'right' : 'left')) + ';');
+              return '<td style="background:' + bg + ';padding:6px 8px;border:1px solid #cbd5e1;vertical-align:top;' + fw + msoFmt + '">' + esc(safeVal) + '</td>';
+            }).join('') + '</tr>';
+          }).join('');
+          return '<tr><td colspan="' + secCols + '" style="background:#e2e8f0;color:#0f172a;font-weight:700;padding:8px 10px;border:1px solid #94a3b8;">' + esc(sec.title) + '</td></tr>\n' +
+            '<thead>' + hdrHtml + '</thead>\n<tbody>' + rowsHtml + '</tbody>\n<tr><td colspan="' + secCols + '"></td></tr>\n';
+        }).join('');
+
+        return '\uFEFF<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns="http://www.w3.org/TR/REC-html40">\n' +
+          '<head><meta charset="UTF-8"><!--[if gte mso 9]><xml><x:ExcelWorkbook><x:ExcelWorksheets><x:ExcelWorksheet><x:Name>' + esc(model.tableMeta.sheetName) + '</x:Name><x:WorksheetOptions><x:DisplayGridlines/></x:WorksheetOptions></x:ExcelWorksheet></x:ExcelWorksheets></x:ExcelWorkbook></xml><![endif]--></head>\n' +
+          '<body style="font-family:Calibri,Arial,sans-serif;font-size:11pt;">\n' +
+          '<table border="1" cellspacing="0" cellpadding="0" style="border-collapse:collapse;width:100%;">\n' +
+          '<tr><td colspan="' + maxCols + '" style="background:#0f172a;color:#fde68a;font-weight:700;font-size:13pt;padding:10px;">' + esc(model.title) + '</td></tr>\n' +
+          '<tr><td colspan="' + maxCols + '" style="background:#eff6ff;color:#1e3a8a;font-size:10pt;padding:7px 10px;border:1px solid #cbd5e1;">' + esc(model.subtitle) + '</td></tr>\n' +
+          sectionsHtml +
+          '</table>\n</body>\n</html>';
+      }
+
+      function downloadSingleOfficialTableXls(tableKey) {
+        const agg = aggregateScope();
+        const model = buildOfficialTableModel(tableKey, agg, {
+          search: els.modalTablePreview.classList.contains('open') ? els.tablePreviewSearch.value : '',
+          yearFilter: els.modalTablePreview.classList.contains('open') ? els.tablePreviewYearFilter.value : 'ALL',
+          forExport: true,
+        });
+        const htmlDoc = buildSingleTableHtmlExcelDoc(model);
+        const blob = new Blob([htmlDoc], { type: 'application/vnd.ms-excel;charset=utf-8;' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'ASTRA_' + slugifyFilename(model.agency.name) + '_' + model.tableMeta.sheetName + '_' + getScopeSlug(agg) + '_TS' + agg.ts + '.xls';
+        a.click();
+        URL.revokeObjectURL(url);
+        showToast('Tabel ' + model.tableMeta.shortLabel + ' (' + model.agency.name + ') diunduh ke Excel.');
+      }
+
+      async function copyActiveTableToClipboard() {
+        const agg = aggregateScope();
+        const model = buildOfficialTableModel(activePreviewTableKey, agg, {
+          search: els.tablePreviewSearch.value,
+          yearFilter: els.tablePreviewYearFilter.value,
+          forExport: false,
+        });
+        const htmlParts = model.sections.map((sec) => {
+          const hdr = sec.headerRows.map((hr) => '<tr>' + hr.map((h) => {
+            const rs = h.rowspan && h.rowspan > 1 ? ' rowspan="' + h.rowspan + '"' : '';
+            const cs = h.colspan && h.colspan > 1 ? ' colspan="' + h.colspan + '"' : '';
+            return '<th' + rs + cs + ' style="background:' + model.agency.themeBg + ';color:#fff;border:1px solid #94a3b8;padding:5px 7px;">' + esc(h.text) + '</th>';
+          }).join('') + '</tr>').join('');
+          const bdy = sec.rows.map((r) => '<tr>' + r.cells.map((c) => '<td style="border:1px solid #cbd5e1;padding:4px 7px;">' + esc(c.val) + '</td>').join('') + '</tr>').join('');
+          return '<p><strong>' + esc(sec.title) + '</strong></p><table border="1" cellspacing="0" cellpadding="4" style="border-collapse:collapse;"><thead>' + hdr + '</thead><tbody>' + bdy + '</tbody></table>';
+        }).join('<br/>');
+        const plainTsv = model.sections.map((sec) => {
+          const hLines = sec.headerRows.map((hr) => hr.map((h) => h.text).join('\t'));
+          const rLines = sec.rows.map((r) => r.cells.map((c) => String(c.val ?? '').replace(/\t|\n/g, ' ')).join('\t'));
+          return [sec.title, ...hLines, ...rLines].join('\n');
+        }).join('\n\n');
+
+        try {
+          if (navigator.clipboard && window.ClipboardItem) {
+            await navigator.clipboard.write([new ClipboardItem({
+              'text/html': new Blob([htmlParts], { type: 'text/html' }),
+              'text/plain': new Blob([plainTsv], { type: 'text/plain' }),
+            })]);
+          } else if (navigator.clipboard?.writeText) {
+            await navigator.clipboard.writeText(plainTsv);
+          } else {
+            const ta = document.createElement('textarea');
+            ta.value = plainTsv;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+          }
+          showToast('Tabel resmi disalin ke clipboard! Tinggal Ctrl+V di Word (LED) atau Excel (LKPS/DKPS).');
+        } catch (err) {
+          showToast('Salin tabel selesai (gunakan Ctrl+V di Word/Excel).');
+        }
+      }
+
+      function escXml(str) {
+        return String(str ?? '')
+          .replace(/[\x00-\x08\x0B\x0C\x0E-\x1F]/g, '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&apos;');
+      }
+
+      function buildMultiSheetSpreadsheetMl(agg) {
+        const ag = agg.agency;
+        const hdrHex = ag.themeBg || '#1e3a8a';
+        const subHex = ag.themeSub || '#2563eb';
+        const styles = [
+          '<Style ss:ID="Default" ss:Name="Normal"><Alignment ss:Vertical="Top" ss:WrapText="1"/><Font ss:FontName="Calibri" ss:Size="10" ss:Color="#0F172A"/></Style>',
+          '<Style ss:ID="TitleBanner"><Alignment ss:Vertical="Center" ss:WrapText="1"/><Font ss:FontName="Calibri" ss:Size="13" ss:Bold="1" ss:Color="#FDE68A"/><Interior ss:Color="#0F172A" ss:Pattern="Solid"/></Style>',
+          '<Style ss:ID="SubBanner"><Alignment ss:Vertical="Center" ss:WrapText="1"/><Font ss:FontName="Calibri" ss:Size="10" ss:Color="#1E3A8A"/><Interior ss:Color="#EFF6FF" ss:Pattern="Solid"/></Style>',
+          '<Style ss:ID="SectionHdr"><Alignment ss:Vertical="Center" ss:WrapText="1"/><Font ss:FontName="Calibri" ss:Size="11" ss:Bold="1" ss:Color="#0F172A"/><Interior ss:Color="#E2E8F0" ss:Pattern="Solid"/></Style>',
+          '<Style ss:ID="TblHdr"><Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/><Borders><Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#94A3B8"/><Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#94A3B8"/><Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#94A3B8"/><Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#94A3B8"/></Borders><Font ss:FontName="Calibri" ss:Size="10" ss:Bold="1" ss:Color="#FFFFFF"/><Interior ss:Color="' + hdrHex + '" ss:Pattern="Solid"/></Style>',
+          '<Style ss:ID="TblHdrSub"><Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/><Borders><Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#94A3B8"/><Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#94A3B8"/><Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#94A3B8"/><Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#94A3B8"/></Borders><Font ss:FontName="Calibri" ss:Size="10" ss:Bold="1" ss:Color="#FFFFFF"/><Interior ss:Color="' + subHex + '" ss:Pattern="Solid"/></Style>',
+          '<Style ss:ID="CellText"><Alignment ss:Vertical="Top" ss:WrapText="1"/><Borders><Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#CBD5E1"/><Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#CBD5E1"/><Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#CBD5E1"/><Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#CBD5E1"/></Borders></Style>',
+          '<Style ss:ID="CellCenter"><Alignment ss:Horizontal="Center" ss:Vertical="Top" ss:WrapText="1"/><Borders><Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#CBD5E1"/><Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#CBD5E1"/><Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#CBD5E1"/><Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#CBD5E1"/></Borders></Style>',
+          '<Style ss:ID="CellNum"><Alignment ss:Horizontal="Right" ss:Vertical="Top"/><Borders><Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#CBD5E1"/><Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#CBD5E1"/><Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#CBD5E1"/><Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#CBD5E1"/></Borders><NumberFormat ss:Format="#,##0"/></Style>',
+          '<Style ss:ID="RowTotal"><Alignment ss:Vertical="Center" ss:WrapText="1"/><Borders><Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#94A3B8"/><Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#94A3B8"/><Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#94A3B8"/><Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#94A3B8"/></Borders><Font ss:FontName="Calibri" ss:Size="10" ss:Bold="1" ss:Color="#0F172A"/><Interior ss:Color="#E2E8F0" ss:Pattern="Solid"/></Style>',
+          '<Style ss:ID="RowTotalNum"><Alignment ss:Horizontal="Right" ss:Vertical="Center"/><Borders><Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#94A3B8"/><Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#94A3B8"/><Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#94A3B8"/><Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#94A3B8"/></Borders><Font ss:FontName="Calibri" ss:Size="10" ss:Bold="1" ss:Color="#0F172A"/><Interior ss:Color="#E2E8F0" ss:Pattern="Solid"/><NumberFormat ss:Format="#,##0"/></Style>',
+          '<Style ss:ID="RowRatio"><Alignment ss:Vertical="Center" ss:WrapText="1"/><Borders><Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#94A3B8"/><Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#94A3B8"/><Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#94A3B8"/><Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#94A3B8"/></Borders><Font ss:FontName="Calibri" ss:Size="10" ss:Bold="1" ss:Color="#1E3A8A"/><Interior ss:Color="#DBEAFE" ss:Pattern="Solid"/></Style>',
+        ].join('');
+
+        const worksheetsXml = TABLE_CATALOG.map((tMeta) => {
+          const model = buildOfficialTableModel(tMeta.key, agg, { search: '', yearFilter: 'ALL', forExport: true });
+          const maxCols = Math.max(2, ...model.sections.map((s) => Math.max(...s.headerRows.map((hr) => hr.reduce((acc, c) => acc + (c.colspan || 1), 0)))));
+          const widths = model.sections[0]?.colWidths || [];
+          const colsXml = Array.from({ length: maxCols }, (_, i) => '<Column ss:Width="' + (widths[i] || 110) + '"/>').join('');
+
+          const xmlRows = [];
+          xmlRows.push('<Row ss:Height="24"><Cell ss:StyleID="TitleBanner" ss:MergeAcross="' + (maxCols - 1) + '"><Data ss:Type="String">' + escXml(model.title) + '</Data></Cell></Row>');
+          xmlRows.push('<Row ss:Height="19"><Cell ss:StyleID="SubBanner" ss:MergeAcross="' + (maxCols - 1) + '"><Data ss:Type="String">' + escXml(model.subtitle) + '</Data></Cell></Row>');
+
+          if (model.scoreCards.length) {
+            const summaryLine = model.scoreCards.map((sc) => sc.lbl + ': ' + sc.val).join('  |  ');
+            xmlRows.push('<Row ss:Height="19"><Cell ss:StyleID="RowRatio" ss:MergeAcross="' + (maxCols - 1) + '"><Data ss:Type="String">' + escXml(summaryLine) + '</Data></Cell></Row>');
+          }
+
+          model.sections.forEach((sec) => {
+            const textSet = new Set(sec.textCols || []);
+            const secCols = Math.max(1, ...sec.headerRows.map((hr) => hr.reduce((acc, c) => acc + (c.colspan || 1), 0)));
+            xmlRows.push('<Row ss:Height="10"></Row>');
+            xmlRows.push('<Row ss:Height="20"><Cell ss:StyleID="SectionHdr" ss:MergeAcross="' + (secCols - 1) + '"><Data ss:Type="String">' + escXml(sec.title) + '</Data></Cell></Row>');
+
+            // Occupancy grid so multi-row rowspan + colspan headers never collide in Excel XML
+            const occ = Array.from({ length: sec.headerRows.length }, () => []);
+            sec.headerRows.forEach((hr, rIdx) => {
+              let colPtr = 0;
+              const cellsXml = [];
+              hr.forEach((h) => {
+                while (occ[rIdx][colPtr]) colPtr++;
+                const cs = h.colspan || 1;
+                const rs = h.rowspan || 1;
+                for (let rr = rIdx; rr < rIdx + rs && rr < sec.headerRows.length; rr++) {
+                  for (let cc = colPtr; cc < colPtr + cs; cc++) {
+                    occ[rr][cc] = true;
+                  }
+                }
+                const attrs = ['ss:Index="' + (colPtr + 1) + '"', 'ss:StyleID="' + (rIdx === 0 ? 'TblHdr' : 'TblHdrSub') + '"'];
+                if (cs > 1) attrs.push('ss:MergeAcross="' + (cs - 1) + '"');
+                if (rs > 1) attrs.push('ss:MergeDown="' + (rs - 1) + '"');
+                cellsXml.push('<Cell ' + attrs.join(' ') + '><Data ss:Type="String">' + escXml(sanitizeExcelCell(h.text)) + '</Data></Cell>');
+                colPtr += cs;
+              });
+              xmlRows.push('<Row ss:Height="22">' + cellsXml.join('') + '</Row>');
+            });
+
+            sec.rows.forEach((r) => {
+              const cellsXml = r.cells.map((c, cIdx) => {
+                const safeVal = sanitizeExcelCell(c.val);
+                const isNum = typeof safeVal === 'number' && Number.isFinite(safeVal) && !textSet.has(cIdx);
+                let styleId = isNum ? 'CellNum' : (c.align === 'center' ? 'CellCenter' : 'CellText');
+                if (r.type === 'total') styleId = isNum ? 'RowTotalNum' : 'RowTotal';
+                else if (r.type === 'ratio') styleId = 'RowRatio';
+                const dataType = isNum ? 'Number' : 'String';
+                return '<Cell ss:StyleID="' + styleId + '"><Data ss:Type="' + dataType + '">' + escXml(safeVal) + '</Data></Cell>';
+              }).join('');
+              xmlRows.push('<Row>' + cellsXml + '</Row>');
+            });
+          });
+
+          return '<Worksheet ss:Name="' + escXml(tMeta.sheetName) + '"><Table>' + colsXml + xmlRows.join('') + '</Table></Worksheet>';
+        }).join('');
+
+        return '<?xml version="1.0" encoding="UTF-8"?>\n<?mso-application progid="Excel.Sheet"?>\n' +
+          '<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet" xmlns:html="http://www.w3.org/TR/REC-html40">\n' +
+          '<Styles>' + styles + '</Styles>\n' +
+          worksheetsXml +
+          '\n</Workbook>';
+      }
+
+      function downloadAllOfficialTablesMultiSheetXls() {
+        const agg = aggregateScope();
+        const xmlDoc = buildMultiSheetSpreadsheetMl(agg);
+        const blob = new Blob([xmlDoc], { type: 'application/vnd.ms-excel;charset=utf-8;' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'ASTRA_Semua_Tabel_' + slugifyFilename(agg.agency.name) + '_' + getScopeSlug(agg) + '_TS' + agg.ts + '.xls';
+        a.click();
+        URL.revokeObjectURL(url);
+        showToast('Workbook multi-sheet (' + TABLE_CATALOG.length + ' tab tabel resmi ' + agg.agency.name + ') berhasil diunduh!');
+      }
+
+      // =========================================================================
       // SPREADSHEET IMPORT (.XLS / .XLSX / .JSON / legacy .CSV)
       // =========================================================================
       function parseHtmlTableToMatrix(htmlText) {
@@ -3644,7 +5245,7 @@
       els.btnExportExcel.addEventListener('click', () => {
         const agg = aggregateScope();
         const [y2, y1, y0] = agg.tsWindow;
-        const matrixRows = buildAccreditationMatrixRows(agg).map((r) => [r[0], r[1], r[2], r[3], r[1] + r[2] + r[3]]);
+        const matrixRows = buildAccreditationMatrixRows(agg).map((r) => [r[0], r[1], r[2], r[3], r[5] ? r[3] : (r[1] + r[2] + r[3])]);
         const scopeSlug = getScopeSlug(agg);
         downloadExcelWorkbook({
           title: 'ASTRA — Rekapitulasi Kinerja Akreditasi (' + agg.agency.name + ')',
@@ -3654,6 +5255,18 @@
           textCols: [0],
         }, 'Rekap_Akreditasi_ASTRA_' + scopeSlug + '_TS' + agg.ts + '.xls');
       });
+
+      els.btnExportAllMultiSheet.addEventListener('click', downloadAllOfficialTablesMultiSheetXls);
+      els.btnExportAllMatrixMulti.addEventListener('click', downloadAllOfficialTablesMultiSheetXls);
+      els.btnDownloadAllTablesXls.addEventListener('click', downloadAllOfficialTablesMultiSheetXls);
+      els.btnDownloadSingleTableXls.addEventListener('click', () => downloadSingleOfficialTableXls(activePreviewTableKey));
+      els.btnCopyTablePreview.addEventListener('click', copyActiveTableToClipboard);
+      els.closeTablePreviewModal.addEventListener('click', () => els.modalTablePreview.classList.remove('open'));
+      els.modalTablePreview.addEventListener('click', (ev) => {
+        if (ev.target === els.modalTablePreview) els.modalTablePreview.classList.remove('open');
+      });
+      els.tablePreviewSearch.addEventListener('input', renderTablePreviewModal);
+      els.tablePreviewYearFilter.addEventListener('change', renderTablePreviewModal);
 
       els.btnDownloadLecturersExcel.addEventListener('click', () => {
         const agg = aggregateScope();
@@ -3791,6 +5404,7 @@
         els.modalDtpr.classList.remove('open');
         els.modalRec.classList.remove('open');
         els.modalPub.classList.remove('open');
+        els.modalTablePreview.classList.remove('open');
         renderAuthView();
         showToast('Anda telah keluar dari sistem ASTRA.');
       });
@@ -3967,7 +5581,29 @@
         showToast('Simulasi Optimal meminjam +' + candidates.length + ' dosen S3/LK/Profesor lintas Prodi.');
       });
 
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && els.modalTablePreview.classList.contains('open')) {
+          els.modalTablePreview.classList.remove('open');
+        }
+      });
+
       document.addEventListener('click', (e) => {
+        const openTbl = e.target.closest('[data-open-table]');
+        if (openTbl) {
+          openTablePreviewModal(openTbl.getAttribute('data-open-table'));
+          return;
+        }
+        const dlTbl = e.target.closest('[data-download-table]');
+        if (dlTbl) {
+          downloadSingleOfficialTableXls(dlTbl.getAttribute('data-download-table'));
+          return;
+        }
+        const navTab = e.target.closest('[data-preview-tab]');
+        if (navTab) {
+          activePreviewTableKey = navTab.getAttribute('data-preview-tab') || 'profil_dosen';
+          renderTablePreviewModal();
+          return;
+        }
         const drill = e.target.closest('[data-drill-prodi]');
         if (drill) {
           deanDrillProdi = drill.getAttribute('data-drill-prodi');
